@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T21:27:35Z",
+  "updated_at": "2026-11-30T19:06:55Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 6,
+  "sources_ok": 5,
   "baseline": {
     "items": [
       {
@@ -371,40 +371,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele, gerichte uitnodiging kan technisch geprofileerde kandidaten snel naar de inschrijving voor de gratis ontmoetingsdag leiden."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-b6d66da7d278b",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "29/10/2026",
-      "sort": 20261029,
-      "source": "Statbel",
-      "title": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDV4YndCYUREX1ByN1A4VTItRVFhSjJJS2xES1lGRnJYS09UUnlWZlJsSHJBVnBwbjhfMUhWOTdkdUFKU3lYdzc3b29Pa1ZmZlUyS1k0U1NUd1NCWWRrb1VaX2FTNmlHTGtYMVM1clJUSGJERW14bTRlbnR4U2Zka1ZHNVVWMWlicXgxOWk3ZUZ5ajBFdkRWN1RqdlRpd3YwN1Q1bnhQeWJYSHcy?oc=5",
-      "topic": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/waar-werken-de-belgen-eigenlijk-een-nieuwe-blik-op-143-miljoen-vestigingen",
-      "ai_analysis": {
-        "samenvatting": "Statbel brengt werkgelegenheid in kaart per vestiging, in plaats van per hoofdkantoor. In het vierde kwartaal van 2024 telde België 1,43 miljoen vestigingen; één op de vijf had werknemers in dienst.",
-        "betekenis": "De vestigingsmethode koppelt jobs aan de plek waar ze werkelijk worden uitgevoerd. Dat is relevant voor Go4Jobs: uitzendwerk hoort bij de administratieve en ondersteunende diensten, één van de vier sectoren die samen 64% van de regionale verschuiving verklaren.",
-        "marketingactie": "Maak een korte LinkedIn-post voor lokale kmo’s over waarom de werkelijke vestigingsplaats een beter beeld geeft van waar mensen werken; vermeld Statbels cijfer van 1,43 miljoen vestigingen in 2024.",
-        "kanttekening": "Statbel noemt de cijfers experimenteel; methodes kunnen wijzigen. Gemeentelijke resultaten zijn bovendien per categorie gepubliceerd, niet als exacte cijfers."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 79,
-        "motivatie": "Sterke invalshoek voor lokale kmo’s: werkgelegenheid koppelen aan de plek waar mensen echt werken, met een concreet Statbel-cijfer. De cijfers zijn experimenteel en gemeentelijke r",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een korte post voor lokale kmo’s kan het verschil tussen hoofdkantoor en werkelijke werkplek helder maken, met Statbels cijfer en de nodige nuance."
       },
       "content_score_version": 2
     },
@@ -837,40 +803,6 @@
       "content_score_version": 2
     },
     {
-      "id": "live-sector-c5be5750f634d",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "29/10/2026",
-      "sort": 20261029,
-      "source": "Statbel",
-      "title": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDV4YndCYUREX1ByN1A4VTItRVFhSjJJS2xES1lGRnJYS09UUnlWZlJsSHJBVnBwbjhfMUhWOTdkdUFKU3lYdzc3b29Pa1ZmZlUyS1k0U1NUd1NCWWRrb1VaX2FTNmlHTGtYMVM1clJUSGJERW14bTRlbnR4U2Zka1ZHNVVWMWlicXgxOWk3ZUZ5ajBFdkRWN1RqdlRpd3YwN1Q1bnhQeWJYSHcy?oc=5",
-      "topic": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-20T15:28:18Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/waar-werken-de-belgen-eigenlijk-een-nieuwe-blik-op-143-miljoen-vestigingen",
-      "ai_analysis": {
-        "samenvatting": "Statbel brengt 1,43 miljoen vestigingen in kaart voor 2015-2024; één op de vijf heeft werknemers. Banen per vestiging geven een ander regionaal beeld dan banen per hoofdkantoor.",
-        "betekenis": "Administratieve en ondersteunende diensten, waaronder uitzendwerk, behoren tot vier sectoren die samen 64% van de verschuiving tussen de gewesten verklaren. Dat maakt de nieuwe kijk op de werkplek relevant voor Go4Jobs.",
-        "marketingactie": "Maak een korte LinkedIn-post die uitlegt waarom banen per vestiging een ander beeld geven dan banen per hoofdkantoor, en vermeld dat uitzendwerk tot de genoemde sectoren behoort.",
-        "kanttekening": "Statbel noemt de cijfers experimenteel; gemeentelijke resultaten zijn bovendien per categorie gepubliceerd en niet als exacte cijfers."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 84,
-        "motivatie": "Sterke link met uitzendarbeid en regionale arbeidsmarktinzichten. Het verschil tussen vestigings- en hoofdkantoorcijfers biedt een concrete invalshoek voor werkgevers; experimentel",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Regionale arbeidsmarktinzichten en de rol van uitzendwerk zijn relevant voor werkgevers en HR."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-sector-bdce29a65ddc8",
       "category": "sector",
       "kind": "Werk & economie",
@@ -1185,6 +1117,74 @@
         "platformreden": "De lokale werkgevers- en arbeidsmarktinzichten passen bij LinkedIn; check eerst of er een volgende editie of deelnamekans is."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-a7d555b7d1169",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "30/11/2026",
+      "sort": 20261130,
+      "source": "VDAB",
+      "title": "Jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTB5dWp6R3ZfdEF2WjlPYmJQZVFkeUo2MGp5WVhUUncxQVItMjZORHV1eHBuUmZ0bVFneFpkckxpSG5MZ191MGxqcGo4RHRVcUFzeHoxTnl4YUNLWTFkeHYwNm5GUzZ6NVRXUHlLNXFMRDdPMlF0OVBNcjdCdmxtWG9nSWtHT21vdGhERHI5aEloLVVaN0w0ZjJYQTVtblItRjhYNTkzS2g0T2NsYVlNQi1TR00tM2x6aHc?oc=5",
+      "topic": "Jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-30T19:06:55Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/oost-vlaanderen/jobbeurs-gent-wil-medewerkers-plasman-benteler-en-brose-nieuwe",
+      "ai_analysis": {
+        "samenvatting": "VDAB en partners organiseren op 5 december 2026 in Wondelgem een jobbeurs voor getroffen medewerkers van Plasman, Benteler, Brose en SNOP. Dertig werkgevers stellen vacatures en opleidingsmogelijkheden voor.",
+        "betekenis": "De beurs richt zich op zo’n 450 automotiveprofielen, waaronder productiearbeiders en logistieke medewerkers. Het artikel vermeldt vacatures voor onder meer operatoren, technisch arbeiders en een vrachtwagenmecanicien.",
+        "marketingactie": "Contacteer VDAB via Güner Koylu om deelname aan een volgende gelijkaardige jobbeurs te bespreken; de huidige beurs is volzet voor werkgevers.",
+        "kanttekening": "Controleer of de beursdatum en contactgegevens nog actueel zijn; de tekst vermeldt dat deelname voor werkgevers volzet is."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 64,
+        "motivatie": "Relevante lokale kansen voor productie- en logistieke profielen, met concrete werkgevers en functies. De beurs is specifiek voor getroffen automotivewerknemers; datum en details mo",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een visuele, lokale post kan de beurs en relevante functies rechtstreeks onder de aandacht brengen van kandidaten."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-38e30305a6920",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "25/11/2026",
+      "sort": 20261125,
+      "source": "Statbel",
+      "title": "Werknemers - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
+      "topic": "Werknemers - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-09T10:23:11Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 daalde de werknemersindex in de industrie exclusief bouw met 1,4% tegenover een jaar eerder. In de bouw steeg die met 0,9%; beide cijfers zijn voorlopig.",
+        "betekenis": "De cijfers tonen een uiteenlopende jaarbeweging in werknemersaantallen: daling in de industrie exclusief bouw en stijging in de bouw. Ze zeggen op zichzelf niets over het aantal vacatures.",
+        "marketingactie": "Maak een korte LinkedIn-post met de voorlopige daling van 1,4% in de industrie exclusief bouw en vermeld expliciet dat dit een werknemersindex is, geen vacaturecijfer.",
+        "kanttekening": "Controleer of de voorlopige cijfers intussen definitief zijn en behoud bij publicatie de afbakening industrie exclusief bouwnijverheid."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 66,
+        "motivatie": "De voorlopige cijfers geven een bruikbaar, concreet signaal over werkgelegenheid in industrie en bouw. Relevant voor productie, maar de index zegt niets over vacatures en de actual",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte marktinzichtenpost past bij LinkedIn; benadruk dat het om een voorlopige werknemersindex gaat, niet om vacatures."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1242,9 +1242,10 @@
     "live-media-4ffd7d68445cb370": "2026-11-25T09:14:11Z",
     "live-sector-2aa68eb68cbdb": "2026-11-25T09:23:32Z",
     "live-sector-0097bdc3e7b60": "2026-11-26T16:51:25Z",
-    "live-sector-6ea5527f31117": "2026-11-28T15:29:11Z"
+    "live-sector-6ea5527f31117": "2026-11-28T15:29:11Z",
+    "live-sector-a7d555b7d1169": "2026-11-30T19:06:55Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
