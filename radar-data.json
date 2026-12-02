@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:12:38Z",
+  "updated_at": "2026-12-02T02:19:56Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
@@ -168,40 +168,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "Een korte post met arbeidsmarktcijfers past bij werkgevers en HR; verwijs naar Arvastat voor lokale details."
-      }
-    },
-    {
-      "id": "live-concurrent-af5637bd3e1d6",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "02/11/2026",
-      "sort": 20261102,
-      "source": "Randstad",
-      "title": "snel werk vinden? in deze jobs start je meteen!",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXMwVTZlRTlzSTI2dFhudWdUSGl1ZzdPaE43aFhvRm9tOTNjdzd3cWFaM29ZNlZUOWdtMWZQUjYxdVRGb2xMcm16cTJ3RF8tbHc2MWtGdkdzaExKbFByR2VLQmlDVmpYdW44OFNyNnFYRjloQmRIMFQ0MXB5eFpoUDN4XzRFbDFTZUZrVlVsc2VEZw?oc=5",
-      "topic": "snel werk vinden? in deze jobs start je meteen!",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "Randstad stelt dat je in onder meer logistiek en productie soms binnen enkele dagen kan starten, ook zonder ervaring of diploma. Voor technische jobs vermelden ze dat bedrijven vaak opleiding op de werkvloer aanbieden.",
-        "betekenis": "De nadruk op snelle opstart en leren op de werkvloer kan helpen om drempels voor kandidaten in productie en logistiek te verlagen. Het artikel zegt niet dat dit voor Go4Jobs-vacatures geldt.",
-        "marketingactie": "Controleer de huidige productie- en logistieke vacatures en maak een post met enkel functies waarvoor de snelle start of opleiding op de werkvloer bevestigd is.",
-        "kanttekening": "Verifieer per vacature de startdatum, vereiste ervaring en beschikbaarheid van opleiding; de claims in het artikel slaan op Randstad-vacatures."
-      },
-      "article_url": "https://www.randstad.be/carriere/sollicitatietips/snel-werk-vinden-jobs-start-je-meteen/",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 69,
-        "motivatie": "Sterke fit voor kandidaten in productie en logistiek; de drempelverlagende boodschap is bruikbaar. De informatie is algemeen en niet Go4Jobs-specifiek, dus publiceer pas na control",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een visuele post met geverifieerde vacatures en startdata spreekt kandidaten aan die snel werk zoeken."
       }
     },
     {
@@ -769,40 +735,6 @@
       "content_score_version": 2
     },
     {
-      "id": "live-concurrent-80aab05773fe7",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "03/11/2026",
-      "sort": 20261103,
-      "source": "Randstad",
-      "title": "4/5 werken: jouw vragen beantwoord.",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGV2cDI1UEdXaWk0dGtBMk9heUk1VFN0R2tSb2Jibm14cTJyd0Q3ZHhVRE53dkhjNGdETG1qZTJqUzhvdnlFNHZRMFNkcFU5M2daaFh1UmFaWDE1ZE5wVDJFaFZ1YnZQZ0hUR0ltZFQzWmMyNjZKMThKVVA2RVFBLUxHM0V0amc?oc=5",
-      "topic": "4/5 werken: jouw vragen beantwoord.",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.randstad.be/carriere/carrieretips/4-5-werken-jouw-vragen-beantwoord/",
-      "ai_analysis": {
-        "samenvatting": "Het artikel legt uit dat 4/5 werken 80% van een voltijds uurrooster is, meestal verdeeld over vier dagen. Het bespreekt onder meer loon, verlof, voordelen en mogelijke pensioenimpact.",
-        "betekenis": "Voor kandidaten die deeltijds werk overwegen, maakt het artikel concreet dat 4/5 in een standaardweek van 38 uur neerkomt op 30,4 uur. Dat kan vragen oproepen over uurrooster en loon.",
-        "marketingactie": "Publiceer een korte Go4Jobs-FAQ of social post: “Wat betekent 4/5 in een 38-urenweek?” Vermeld 30,4 uur en dat de spreiding per werkgever kan verschillen.",
-        "kanttekening": "Controleer vóór publicatie de actuele regels rond loon, verlof en pensioen bij officiële bronnen; het artikel meldt dat de pensioenhervorming 2025-2029 nog niet volledig vaststaat."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 76,
-        "motivatie": "Sterke match voor kandidaten die deeltijds werk overwegen. De concrete omzetting naar 30,4 uur in een 38-urenweek leent zich tot een bruikbare FAQ; loon, verlof en pensioen vragen ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een korte, visuele FAQ over 30,4 uur beantwoordt een concrete kandidaatvraag op Facebook of Instagram."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-sector-bdce29a65ddc8",
       "category": "sector",
       "kind": "Werk & economie",
@@ -1185,6 +1117,76 @@
         "platformreden": "Een korte marktinzichtenpost past bij LinkedIn; benadruk dat het om een voorlopige werknemersindex gaat, niet om vacatures."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-1f7292d9f4920",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "30/11/2026",
+      "sort": 20261130,
+      "source": "Randstad",
+      "title": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGNXNG8waUlaRW9tTHhteHFKUzF5ckpscTUyN2hNVFJBZXVqS3Znb1QySDNUVkVvVXkyblFkZUlyTi15b2hpMlQ5YndRQ0J1Z01HS1RhSXZCNUJvaVl4NndRQlNXajhBeE53N3RFYThfZlV5RVZTVl9QczN5UVNrWEFMLVBBelZkQnlqdDdmZ3VIdmNiVlpyYzRNdm4tZmNPLXMxRHdqMFNjc0lTVXNkVmh3UlVFR0FL?oc=5",
+      "topic": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-02T02:19:56Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/jobbeurs-gent-wil-medewerkers-plasman-benteler-brose-nieuwe-jobkansen-bieden/",
+      "ai_analysis": {
+        "samenvatting": "VDAB en partners organiseren op 5 december in Wondelgem een jobbeurs voor getroffen medewerkers van Plasman, Benteler en Brose. Dertig werkgevers bieden gesprekken, vacatures en informatie over opleiding; ook ex-medewerkers van SNOP zijn welkom.",
+        "betekenis": "De beurs richt zich onder meer op productiearbeiders en logistieke medewerkers, en vermeldt vacatures voor operatoren en technische functies. Dat sluit aan bij profielen waarvoor Go4Jobs kandidaten kan bemiddelen.",
+        "marketingactie": "Neem contact op met VDAB via de in het artikel genoemde contactpersoon en pols naar deelname aan toekomstige gelijkaardige jobbeurzen met vacatures voor operatoren en logistieke medewerkers.",
+        "kanttekening": "Het artikel vermeldt geen jaartal bij 5 december. Controleer of de beurs nog moet plaatsvinden en of er toekomstige edities zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
+    },
+    {
+      "id": "live-sector-17eb36a8afc0b",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "18/11/2026",
+      "sort": 20261118,
+      "source": "Statbel",
+      "title": "Productie in de bouwnijverheid - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkxiMVNTSHY5TDJsa2R2NmhCWVFyaWVvdDhGTVlEam1obVExSlZpTDJKT2txUWdjU0dLaVlOUWMxUk9ZbzVTNlV1bFYzOXZmcGZ6ckpDdEQ5MS0yblZSWkFXdGRIZkMxa1VlZndwUzRJSmxWVmpra1lXN3Z2V193Ujg2b0V5TFNkUjMzNFlzeWhEYXBDckxQNmp3?oc=5",
+      "topic": "Productie in de bouwnijverheid - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-02T02:19:56Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-bouwnijverheid",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgezuiverde productie-index in de bouwnijverheid daalde in september 2026 met 0,6% tegenover augustus. De werkdaggezuiverde index steeg met 0,5% tegenover september 2025; de septemberresultaten zijn voorlopig.",
+        "betekenis": "De index volgt de economische activiteit op basis van het volume gewerkte uren. De cijfers tonen geen rechtstreeks bewijs over de vraag naar uitzendkrachten.",
+        "marketingactie": "Geen directe actie: het artikel geeft geen concrete aanwijzing over de vraag naar uitzendkrachten in sectoren waarop Go4Jobs focust.",
+        "kanttekening": "De septemberresultaten zijn voorlopig en kunnen nog worden herzien."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 27,
+        "motivatie": "De cijfers over de bouw kunnen lokaal relevant zijn, maar zeggen niets rechtstreeks over de vraag naar uitzendkrachten. De resultaten zijn bovendien voorlopig en bieden weinig onde",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "Zonder concrete link met uitzendarbeid of een bruikbare tip voor kandidaten of werkgevers levert dit geen zinvolle eigen Go4Jobs-content op."
+      },
+      "content_score_version": 2,
+      "combined_score": 33,
+      "market_interest": {
+        "theme": "productiejobs",
+        "score": 50,
+        "avg_monthly_searches": 880,
+        "keyword": "productiemedewerker",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 48
+      }
     }
   ],
   "first_seen_ids": {
@@ -1243,9 +1245,11 @@
     "live-sector-2aa68eb68cbdb": "2026-11-25T09:23:32Z",
     "live-sector-0097bdc3e7b60": "2026-11-26T16:51:25Z",
     "live-sector-6ea5527f31117": "2026-11-28T15:29:11Z",
-    "live-sector-a7d555b7d1169": "2026-11-30T19:06:55Z"
+    "live-sector-a7d555b7d1169": "2026-11-30T19:06:55Z",
+    "live-concurrent-1f7292d9f4920": "2026-12-02T02:19:56Z",
+    "live-sector-17eb36a8afc0b": "2026-12-02T02:19:56Z"
   },
-  "new_count": 0,
-  "content_score_backfill_ran": true,
-  "platform_backfill_ran": true
+  "new_count": 2,
+  "content_score_backfill_ran": false,
+  "platform_backfill_ran": false
 }
