@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:19:56Z",
+  "updated_at": "2026-12-02T11:58:55Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
@@ -235,40 +235,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De vacaturechecklist biedt werkgevers en HR een concrete aanleiding om inclusiever aanwerven te bespreken."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-217cce6fde5c3",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Statbel",
-      "title": "Loonmassa - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
-      "topic": "Loonmassa - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-11T07:29:10Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
-      "ai_analysis": {
-        "samenvatting": "In het tweede kwartaal van 2026 steeg de seizoensgecorrigeerde loonmassa-index in de industrie met 1,3% tegenover hetzelfde kwartaal in 2025. De cijfers zijn voorlopig.",
-        "betekenis": "De stijging betreft de totale loonmassa, niet het loon per werknemer. Ze geeft dus geen uitsluitsel over individuele loonverhogingen.",
-        "marketingactie": "Maak een korte LinkedIn-post over de stijging van 1,3% in de industrie en vermeld duidelijk dat dit de totale loonmassa betreft en dat de cijfers voorlopig zijn.",
-        "kanttekening": "Controleer de publicatiedatum en of de voorlopige cijfers intussen zijn herzien."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 59,
-        "motivatie": "De stijging in de industrie is relevant voor werkgevers en productie, maar de loonmassa zegt niets over individuele loonstijgingen. De cijfers zijn voorlopig en de publicatiedatum ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een beknopt marktinzicht voor werkgevers en HR, met de nuance dat het om totale loonmassa en voorlopige cijfers gaat."
       },
       "content_score_version": 2
     },
@@ -697,40 +663,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De arbeidskoststijging biedt werkgevers een concreet aanknopingspunt voor een gesprek over personeelsplanning, mits de publicatiedatum wordt gecontrol"
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-328b2f1568a1d",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Statbel",
-      "title": "Loonmassa - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
-      "topic": "Loonmassa - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
-      "ai_analysis": {
-        "samenvatting": "De seizoensgecorrigeerde loonmassa-index in de industrie bedroeg 123,27 in het tweede kwartaal van 2026, een stijging van 1,3% tegenover hetzelfde kwartaal in 2025. De cijfers zijn voorlopig.",
-        "betekenis": "De stijging gaat over de totale loonmassa in de industrie, niet noodzakelijk over het loon van individuele werknemers. Ze biedt Go4Jobs een concreet cijfer om de evolutie van de industriële loonmassa te duiden.",
-        "marketingactie": "Maak een korte LinkedIn-post met de industriële loonmassa-index en de jaarstijging van 1,3%; vermeld duidelijk dat dit een voorlopige, geaggregeerde loonmassa-index is.",
-        "kanttekening": "Controleer of Statbel de voorlopige cijfers intussen heeft herzien en behoud het onderscheid tussen totale loonmassa en individueel loon."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 56,
-        "motivatie": "De industriële loonmassa-index is een bruikbaar marktgegeven voor werkgevers en productiecontext. De stijging van 1,3% is concreet, maar zegt niets rechtstreeks over individuele lo",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een voorlopige geaggregeerde loonmassa-index past als marktinzicht voor werkgevers, mits duidelijk onderscheiden van individueel loon."
       },
       "content_score_version": 2
     },
@@ -1187,6 +1119,84 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 48
       }
+    },
+    {
+      "id": "live-sector-60e5bface6bd4",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "02/12/2026",
+      "sort": 20261202,
+      "source": "Statbel",
+      "title": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzFUMWFWUjEwM2lJUFBscGVKQmRvMnVhR09wM0lrTjduQURxcTVqNTlTR1dYVGVXTUZza3QwRV9HSldoajg4WVp1bGFWTzFnTEdfVFVFc1ptYkU2LXdPSUdNRGVxbDRnZFBvLXN0WWwxSGpGNG5jdHFUWVVnaTc5aWhISU5fMHZJVDhNenhCYnFhTnk3ZkVib2kxSXlCdW94Z1lrVnNweGFXeVE?oc=5",
+      "topic": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-02T11:58:55Z",
+      "article_url": "https://statbel.fgov.be/nl/nieuws/slechts-een-op-vier-personen-met-ernstige-langdurige-hinder-heeft-een-job",
+      "ai_analysis": {
+        "samenvatting": "Volgens Statbel ervaart 7% van de 15- tot 64-jarigen ernstige langdurige hinder; 26% van hen heeft een job tegenover 67% van de totale bevolking. Van de niet-werkenden die nog zouden kunnen werken, noemt 52% aanpassing van taken en 42% aanpassing van de hoeveelheid werk als ondersteuning.",
+        "betekenis": "De cijfers tonen een grote kloof in tewerkstelling. Aanpassingen van taken en werkhoeveelheid zijn de vaakst genoemde vormen van ondersteuning bij niet-werkenden die nog kunnen werken.",
+        "marketingactie": "Maak een korte checklist voor lokale werkgevers met de twee vaakst genoemde aanpassingen: taken en hoeveelheid werk; baseer de inhoud expliciet op Statbel-cijfers uit 2025.",
+        "kanttekening": "Het gaat om schattingen op basis van subjectieve enquêteantwoorden; meerdere ondersteuningsvormen konden worden aangeduid. Vermeld dat bij publicatie."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 89,
+        "motivatie": "Sterke match voor lokale werkgevers: Statbel-cijfers bieden concrete aanknopingspunten voor een checklist over taken en werkhoeveelheid. Vermeld bij publicatie de beperkingen van d",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een praktische checklist met Statbel-cijfers is relevant voor werkgevers en HR en biedt een concrete aanleiding voor gesprek."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-066c2fd71f900",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "24/11/2026",
+      "sort": 20261124,
+      "source": "Randstad",
+      "title": "heb ik als uitzendkracht recht op een eindejaarspremie?",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlBDUE1yQWQybG1aZzZNYWFQX3VobFdKNjdsa3NFM3FISm9Zbkh2dFdSM2ZZaUp2engyc3pBSk5zNWEwQVp6TEF4dEFvZVk0My1JVEo4VkFyUW1McG1OYnNmVzMtR3lqYjlQemdYbEVFZkpiRk15dEVXcVpDaldnTl9hZmRzT0xjT0tJVUxOSEx5aFlQZW5PZm5EcGJGX0k?oc=5",
+      "topic": "heb ik als uitzendkracht recht op een eindejaarspremie?",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-02T11:58:55Z",
+      "article_url": "https://www.randstad.be/carriere/carrieretips/heb-ik-als-uitzendkracht-recht-een-eindejaarspremie/",
+      "ai_analysis": {
+        "samenvatting": "Voor de eindejaarspremie in 2026 moeten uitzendkrachten in de periode 1 juli 2025 tot en met 30 juni 2026 minstens 65 dagen of 494 uren gewerkt hebben. De premie bedraagt 8,33% van het brutoloon uit die periode.",
+        "betekenis": "Uitzendkrachten kunnen hun prestaties toetsen aan die drempel en weten zo wanneer ze het Sociaal Fonds moeten contacteren als hun premiedocument begin december uitblijft.",
+        "marketingactie": "Plaats op Go4Jobs-kanalen een korte FAQ met de drempel van 65 dagen of 494 uren en de oproep om het Sociaal Fonds te contacteren als het document begin december ontbreekt.",
+        "kanttekening": "Controleer vóór publicatie of de voorwaarden en timing voor de premie van 2026 nog actueel zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 82,
+        "motivatie": "Praktische en sterk doelgroepgerichte informatie over een concrete premie voor uitzendkrachten. De drempel en vervolgstap lenen zich voor een eigen FAQ; controleer wel de voorwaard",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een korte, visuele FAQ bereikt kandidaten snel en maakt de drempel en vervolgstap makkelijk deelbaar."
+      },
+      "content_score_version": 2,
+      "combined_score": 78,
+      "market_interest": {
+        "theme": "interim-jobs",
+        "score": 65,
+        "avg_monthly_searches": 2400,
+        "keyword": "interim jobs",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 61
+      }
     }
   ],
   "first_seen_ids": {
@@ -1247,7 +1257,9 @@
     "live-sector-6ea5527f31117": "2026-11-28T15:29:11Z",
     "live-sector-a7d555b7d1169": "2026-11-30T19:06:55Z",
     "live-concurrent-1f7292d9f4920": "2026-12-02T02:19:56Z",
-    "live-sector-17eb36a8afc0b": "2026-12-02T02:19:56Z"
+    "live-sector-17eb36a8afc0b": "2026-12-02T02:19:56Z",
+    "live-sector-60e5bface6bd4": "2026-12-02T11:58:55Z",
+    "live-concurrent-066c2fd71f900": "2026-12-02T11:58:55Z"
   },
   "new_count": 2,
   "content_score_backfill_ran": false,
