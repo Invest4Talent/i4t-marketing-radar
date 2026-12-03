@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T11:58:55Z",
+  "updated_at": "2026-12-03T07:11:55Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 5,
+  "sources_ok": 7,
   "baseline": {
     "items": [
       {
@@ -1259,9 +1259,12 @@
     "live-concurrent-1f7292d9f4920": "2026-12-02T02:19:56Z",
     "live-sector-17eb36a8afc0b": "2026-12-02T02:19:56Z",
     "live-sector-60e5bface6bd4": "2026-12-02T11:58:55Z",
-    "live-concurrent-066c2fd71f900": "2026-12-02T11:58:55Z"
+    "live-concurrent-066c2fd71f900": "2026-12-02T11:58:55Z",
+    "live-media-d1fe6b1396b80d7f": "2026-12-03T07:11:55Z",
+    "live-media-93642f439ec49c76": "2026-12-03T07:11:55Z",
+    "live-media-95abbd8a4b6203be": "2026-12-03T07:11:55Z"
   },
-  "new_count": 2,
+  "new_count": 3,
   "content_score_backfill_ran": false,
   "platform_backfill_ran": false
 }
