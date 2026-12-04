@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:47:02Z",
+  "updated_at": "2026-12-04T21:38:33Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 6,
   "baseline": {
@@ -1006,7 +1006,15 @@
         "kanttekening": "Het artikel vermeldt geen jaartal bij 5 december. Controleer of de beurs nog moet plaatsvinden en of er toekomstige edities zijn."
       },
       "ai_version": 2,
-      "ai_status": "geanalyseerd"
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 48,
+        "motivatie": "Sterke lokale aansluiting bij productie- en logistieke profielen en concrete werkgevers, maar het jaartal ontbreekt. Zonder bevestiging van de datum of een nieuwe editie is eigen c",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "De beursdatum en eventuele nieuwe edities zijn onzeker; publicatie kan kandidaten misleiden."
+      },
+      "content_score_version": 2
     },
     {
       "id": "live-sector-17eb36a8afc0b",
@@ -1154,7 +1162,15 @@
         "kanttekening": "Controleer de recentste VDAB-cijfers en de evolutie per gemeente vóór je de oproep lokaal richt."
       },
       "ai_version": 2,
-      "ai_status": "geanalyseerd"
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 78,
+        "motivatie": "De cijfers bieden een bruikbare aanleiding om vrij ingeschreven werkzoekenden rechtstreeks naar Go4Jobs-vacatures en contactmogelijkheden te leiden. De doelgroep sluit aan, al is d",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een visuele Facebook- of Instagram-post kan werkzoekenden rechtstreeks naar passende vacatures en contactmogelijkheden leiden."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1224,7 +1240,7 @@
     "live-sector-68d696720a168": "2026-12-04T14:47:02Z",
     "live-concurrent-81734fc770570": "2026-12-04T14:47:02Z"
   },
-  "new_count": 2,
-  "content_score_backfill_ran": false,
-  "platform_backfill_ran": false
+  "new_count": 0,
+  "content_score_backfill_ran": true,
+  "platform_backfill_ran": true
 }
