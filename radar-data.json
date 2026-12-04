@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T16:05:04Z",
+  "updated_at": "2026-12-04T14:47:02Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 7,
+  "sources_ok": 6,
   "baseline": {
     "items": [
       {
@@ -137,40 +137,6 @@
   },
   "live": [
     {
-      "id": "live-sector-bd5f8b545c31b",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "VDAB",
-      "title": "23% minder werkzoekenden met een uitkeringsaanvraag",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQURxYlI2cUVqSS14TWJ0ZGdTWkx0LTcwWnFnbm0zRERnNjVCYlFRdnB6VHpuczRTenVFSEU2SEhmRFFwcm9oU1Q5WlY4eTMzdXk3MzJFQWpfbS1xNFlWa0s2QVUtaG1kZnByekF5a2RSZElPQktid18tTm1VWC1NRE9fSjhBdzFSTGhrdlJjVW9ZdXlX?oc=5",
-      "topic": "23% minder werkzoekenden met een uitkeringsaanvraag",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "Eind oktober 2026 telde VDAB 23% minder werkzoekenden met een uitkeringsaanvraag dan een jaar eerder. Het aantal voormalig niet-beroepsactieve werkzoekenden steeg in die periode met 23%.",
-        "betekenis": "De verschuiving tussen deze twee groepen is relevant voor hoe de Vlaamse werkzoekendenpopulatie wordt beschreven. De cijfers tonen niet hoeveel kandidaten beschikbaar zijn voor vacatures bij Go4Jobs.",
-        "marketingactie": "Deel een korte post met beide VDAB-cijfers en verwijs naar Arvastat voor gedetailleerde cijfers per gemeente; suggereer niet dat er daardoor meer kandidaten beschikbaar zijn.",
-        "kanttekening": "Controleer vóór publicatie of de cijfers over oktober 2026 nog actueel zijn. VDAB vermeldt dat einddatums van uitkeringen in Arvastat momentopnames zijn."
-      },
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 52,
-        "motivatie": "De verschuiving in VDAB-cijfers is relevant voor de Vlaamse arbeidsmarkt, maar zegt niets over beschikbare kandidaten voor vacatures. De cijfers bieden een concrete invalshoek, al ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een korte post met arbeidsmarktcijfers past bij werkgevers en HR; verwijs naar Arvastat voor lokale details."
-      }
-    },
-    {
       "id": "live-sector-d2595e6f2e2f3",
       "category": "sector",
       "kind": "Werk & economie",
@@ -201,40 +167,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "LinkedIn past bij een concrete werkgeversinvalshoek voor lokale kmo’s; verifieer eerst welk statistiekjaar bij de cijfers hoort."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-fec1f4133d8c8",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Start People",
-      "title": "Post | Diversiteit en inclusie op de werkvloer: waar begin je als werkgever? - startpeople.be",
-      "summary": "Nieuw artikel gevonden bij Start People. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2pkQTB0b2ZhLUo0bURvUWk5ZkVHX3hlZ3EwR0VpWW5OSHlXVGxuRnVPNEFhVDlZRkEtb3ZJYWlUcEgtVVlEeGN2UVhIRmJTVGNQZVg0S2Ffc21FNjN6MWF2STl1c3Z2RnFjN2s3NFZFV19YTU1tY0ZfYnpkUnBfekp0azhTSS1Uc0tZbzJieUtZLUtmT0FZeEVmMXlUTkxPVVc5aHdyN214dXR5dUJNdXFENG43ZkxTUG1UZHZWbGxYdG04aEE?oc=5",
-      "topic": "Post | Diversiteit en inclusie op de werkvloer: waar begin je als werkgever? - startpeople.be",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-10T07:25:45Z",
-      "article_url": "https://www.startpeople.be/nl/over-start-people/nieuws/post/diversiteit-en-inclusie-op-de-werkvloer-waar-begin-je-als-werkgever",
-      "ai_analysis": {
-        "samenvatting": "Het artikel geeft vijf stappen voor inclusiever aanwerven, van vacaturevereisten kritisch bekijken tot medewerkers goed onthalen. Het raadt aan essentiële vereisten te onderscheiden van vaardigheden die je via opleiding kunt aanleren.",
-        "betekenis": "Die aanpak kan helpen om kandidaten met een ander parcours niet op voorhand uit te sluiten. Het artikel zegt dat werkgevers zo breder naar talent kunnen kijken.",
-        "marketingactie": "Maak met één klant een vacaturechecklist die per vereiste aangeeft of die essentieel is vanaf dag één of via opleiding kan worden aangeleerd.",
-        "kanttekening": "Controleer met de klant welke vaardigheden en welk taalniveau nodig zijn om de concrete taken goed en veilig uit te voeren."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 78,
-        "motivatie": "Sterke relevantie voor kmo-werkgevers en bruikbare aanpak: een checklist helpt onnodige vacaturevereisten te herkennen. De invalshoek is concreet, al is inclusieve aanwerving op zi",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De vacaturechecklist biedt werkgevers en HR een concrete aanleiding om inclusiever aanwerven te bespreken."
       },
       "content_score_version": 2
     },
@@ -441,10 +373,10 @@
         "platformreden": "De cijfers zijn vooral relevant als marktcontext voor productiebedrijven en een voorzichtige vraag over hun personeelsplanning."
       },
       "content_score_version": 2,
-      "combined_score": 60,
+      "combined_score": 61,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 50,
+        "score": 51,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -624,7 +556,7 @@
       "combined_score": 28,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 50,
+        "score": 51,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -702,7 +634,7 @@
       "combined_score": 64,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 50,
+        "score": 51,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -906,7 +838,7 @@
       "combined_score": 59,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 50,
+        "score": 51,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -1112,7 +1044,7 @@
       "combined_score": 33,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 50,
+        "score": 51,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -1197,6 +1129,32 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 61
       }
+    },
+    {
+      "id": "live-sector-68d696720a168",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "03/12/2026",
+      "sort": 20261203,
+      "source": "VDAB",
+      "title": "4% daling van aantal werkzoekenden zonder werk",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaDNDMlg5MUdNVnNrLV9oWC1jQ1FsNW1GN2Y2ODRnSlJwdmEzLWdpOVNOYjdTLWlSN3J0QWtHeDBDWUpfSEZ2bWF4Mmd1alBpc0ZqMkF1VkdVWjV1UzJ0R3FxbFdoRHRoVVVrMk9aeXZTblNMNWcycExucEJqZ3o0UXlzSEFreUJzQUNTUzlwQ2NIejVoM240M1dR?oc=5",
+      "topic": "4% daling van aantal werkzoekenden zonder werk",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-04T14:47:02Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/algemeen/4-daling-van-aantal-werkzoekenden-zonder-werk",
+      "ai_analysis": {
+        "samenvatting": "In november 2026 waren er 214.062 werkzoekenden zonder werk in Vlaanderen, 4% minder dan een jaar eerder. Werkzoekenden met een uitkeringsaanvraag daalden met 22%, terwijl voormalig niet-beroepsactieve werkzoekenden met 23% stegen.",
+        "betekenis": "De stijging bij voormalig niet-beroepsactieve werkzoekenden wijst op een groeiende groep die mogelijk niet via de gebruikelijke uitkeringsaanvraag in beeld komt. Bijna de helft van die groep is vrij ingeschreven bij VDAB.",
+        "marketingactie": "Plaats een gerichte oproep voor vrij ingeschreven werkzoekenden met een link naar Go4Jobs-vacatures en de mogelijkheid om contact op te nemen.",
+        "kanttekening": "Controleer de recentste VDAB-cijfers en de evolutie per gemeente vóór je de oproep lokaal richt."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
     }
   ],
   "first_seen_ids": {
@@ -1262,9 +1220,11 @@
     "live-concurrent-066c2fd71f900": "2026-12-02T11:58:55Z",
     "live-media-d1fe6b1396b80d7f": "2026-12-03T07:11:55Z",
     "live-media-93642f439ec49c76": "2026-12-03T07:11:55Z",
-    "live-media-95abbd8a4b6203be": "2026-12-03T07:11:55Z"
+    "live-media-95abbd8a4b6203be": "2026-12-03T07:11:55Z",
+    "live-sector-68d696720a168": "2026-12-04T14:47:02Z",
+    "live-concurrent-81734fc770570": "2026-12-04T14:47:02Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": false,
   "platform_backfill_ran": false
 }
