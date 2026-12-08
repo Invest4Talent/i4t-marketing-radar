@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:28:57Z",
+  "updated_at": "2026-12-08T03:09:56Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
@@ -136,40 +136,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-d2595e6f2e2f3",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Arbeidskosten - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2tCQndvc1RRSDdfRUp5Q1duV3ZxMzhVUHJtdUUxbDh0cjNsUmJVSWJKelA1a0FVOHFMSldsdjNMcWpmb29YUk1xR0J0c2hobS1vam00bmRrVGl5V0cyRV90Mkx4NjIzWVpSa3ViSDlIUkpMc2N3SnMwN1lJSkZvSUFGYmMwaFprWGw5NldR?oc=5",
-      "topic": "Arbeidskosten - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-10T07:25:45Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/lonen-en-arbeidskosten/arbeidskosten",
-      "ai_analysis": {
-        "samenvatting": "Statbel meldt een gemiddelde arbeidskost van €48,61 per werkuur in 2024, tegenover €40,50 in 2020. De kosten verschillen volgens sector, bedrijfsgrootte en gewest; de cijfers slaan op ondernemingen met meer dan 10 werknemers.",
-        "betekenis": "Voor lokale kmo’s kunnen de kosten sterk afwijken van het gemiddelde: bedrijven met 10 tot 49 werknemers zitten op €41,80 per uur. Dat cijfer kan helpen om een gesprek over personeelskosten concreet te maken.",
-        "marketingactie": "Maak een korte LinkedIn-post voor lokale kmo’s met het verschil tussen €48,61 gemiddeld en €41,80 bij bedrijven met 10 tot 49 werknemers; vermeld duidelijk de doelgroep en periode.",
-        "kanttekening": "Controleer de publicatieperiode vóór gebruik: de tekst noemt resultaten voor 2024, maar vermeldt ook dat het laatste statistiekjaar 2020 is."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 61,
-        "motivatie": "Concrete cijfers over arbeidskosten zijn relevant voor lokale kmo’s en werkgevers. De vergelijking biedt een bruikbare invalshoek, maar de tegenstrijdige vermelding van het statist",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij een concrete werkgeversinvalshoek voor lokale kmo’s; verifieer eerst welk statistiekjaar bij de cijfers hoort."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-abb469e60311f",
       "category": "sector",
@@ -1171,6 +1137,50 @@
         "platformreden": "Een visuele Facebook- of Instagram-post kan werkzoekenden rechtstreeks naar passende vacatures en contactmogelijkheden leiden."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-8b11c9eaa5270",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "04/12/2026",
+      "sort": 20261204,
+      "source": "Randstad",
+      "title": "een flexijobber aanwerven: win-win",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXpreDU2UlRMWXZTZDc0RlZaRDg2cU11amNqUG54cmViOXFxQXQ3TGJFTVZMZVFGZVZjd0xES2dNa0FGdzlSa0tMUlk3cFRLa0xERFJqYVhlMVVQNkx4NDRTTElQb0dqTmJpQkluVnNhRk44NFVRaVlTdDkxWHhHc2xCMmZSWkhYTU9OeWc3ZmNHZmp1X1ZxbTlSVTB6UQ?oc=5",
+      "topic": "een flexijobber aanwerven: win-win",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-08T03:09:56Z",
+      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/een-flexijobber-aanwerven-win-win/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel meldt dat flexijobs vanaf 1 juli 2026 uitbreiden naar bijna alle sectoren, met een opt-out voor sectoren. Het noemt een werkgeversbijdrage van 28% en wijst erop dat opleiding nodig kan zijn.",
+        "betekenis": "Voor Go4Jobs-klanten kan de aangekondigde uitbreiding extra flexibele inzet mogelijk maken, maar sectoren kunnen flexijobs uitsluiten. De toepasbaarheid hangt dus af van de sector van de klant.",
+        "marketingactie": "Maak voor productie- en logistiekklanten een korte sectorcheck: vraag na of hun sector flexijobs toelaat en bied aan de personeelsplanning te bespreken.",
+        "kanttekening": "Controleer de ingangsdatum, de actuele sectoropt-outs en de genoemde voorwaarden; de tekst bevat tegenstrijdige verwijzingen naar ‘sinds 1 juli’ en 1 juli 2026."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "Relevant voor productie- en logistiekklanten die flexibele inzet overwegen. De werkgeversbijdrage en opleidingsnood zijn bruikbaar, en een sectorcheck is een concrete invalshoek. D",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een sectorcheck en gesprek over personeelsplanning sluiten aan bij werkgevers en HR, maar vereisen eerst verificatie van datum en voorwaarden."
+      },
+      "content_score_version": 2,
+      "combined_score": 76,
+      "market_interest": {
+        "theme": "flexi-jobs",
+        "score": 100,
+        "avg_monthly_searches": 49500,
+        "keyword": "flexi job",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 100
+      }
     }
   ],
   "first_seen_ids": {
@@ -1239,9 +1249,10 @@
     "live-media-95abbd8a4b6203be": "2026-12-03T07:11:55Z",
     "live-sector-68d696720a168": "2026-12-04T14:47:02Z",
     "live-concurrent-81734fc770570": "2026-12-04T14:47:02Z",
-    "live-media-e4263c89a57cda6f": "2026-12-05T15:35:04Z"
+    "live-media-e4263c89a57cda6f": "2026-12-05T15:35:04Z",
+    "live-concurrent-8b11c9eaa5270": "2026-12-08T03:09:56Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
