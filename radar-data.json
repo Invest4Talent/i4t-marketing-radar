@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:09:56Z",
+  "updated_at": "2026-12-08T18:18:31Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
@@ -529,40 +529,6 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 48
       }
-    },
-    {
-      "id": "live-sector-e52d8151d40a4",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Arbeidskosten - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2tCQndvc1RRSDdfRUp5Q1duV3ZxMzhVUHJtdUUxbDh0cjNsUmJVSWJKelA1a0FVOHFMSldsdjNMcWpmb29YUk1xR0J0c2hobS1vam00bmRrVGl5V0cyRV90Mkx4NjIzWVpSa3ViSDlIUkpMc2N3SnMwN1lJSkZvSUFGYmMwaFprWGw5NldR?oc=5",
-      "topic": "Arbeidskosten - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/lonen-en-arbeidskosten/arbeidskosten",
-      "ai_analysis": {
-        "samenvatting": "Volgens Statbel kostte een werkuur Belgische bedrijven in 2024 gemiddeld €48,61, 20% meer dan in 2020. De kosten verschillen volgens sector, bedrijfsgrootte en gewest; de cijfers slaan op ondernemingen met meer dan 10 werknemers.",
-        "betekenis": "De stijging van 20% is een concreet aanknopingspunt om met kmo’s over hun personeelsplanning te praten. De cijfers geven geen afzonderlijke arbeidskost voor productie- of logistieke kmo’s.",
-        "marketingactie": "Maak een korte LinkedIn-post met de stijging van €40,50 naar €48,61 per werkuur en nodig lokale kmo’s uit om met Go4Jobs over hun personeelsplanning te praten.",
-        "kanttekening": "Controleer de publicatie: de tekst noemt resultaten voor 2024, maar vermeldt bij de frequentie dat het laatste jaar 2020 is."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 64,
-        "motivatie": "De stijging van de gemiddelde uurkost is bruikbare context voor werkgevers en personeelsplanning. De cijfers zijn relevant voor lokale kmo’s, maar omvatten alleen ondernemingen met",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De arbeidskoststijging biedt werkgevers een concreet aanknopingspunt voor een gesprek over personeelsplanning, mits de publicatiedatum wordt gecontrol"
-      },
-      "content_score_version": 2
     },
     {
       "id": "live-sector-bdce29a65ddc8",
@@ -1250,7 +1216,8 @@
     "live-sector-68d696720a168": "2026-12-04T14:47:02Z",
     "live-concurrent-81734fc770570": "2026-12-04T14:47:02Z",
     "live-media-e4263c89a57cda6f": "2026-12-05T15:35:04Z",
-    "live-concurrent-8b11c9eaa5270": "2026-12-08T03:09:56Z"
+    "live-concurrent-8b11c9eaa5270": "2026-12-08T03:09:56Z",
+    "live-concurrent-a613e7a4dcb1c": "2026-12-08T18:18:31Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
