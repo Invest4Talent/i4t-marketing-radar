@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:18:54Z",
+  "updated_at": "2026-12-09T20:52:26Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
@@ -1217,9 +1217,11 @@
     "live-concurrent-81734fc770570": "2026-12-04T14:47:02Z",
     "live-media-e4263c89a57cda6f": "2026-12-05T15:35:04Z",
     "live-concurrent-8b11c9eaa5270": "2026-12-08T03:09:56Z",
-    "live-concurrent-a613e7a4dcb1c": "2026-12-08T18:18:31Z"
+    "live-concurrent-a613e7a4dcb1c": "2026-12-08T18:18:31Z",
+    "live-media-1eb03a2cabf4fea5": "2026-12-09T20:52:26Z",
+    "live-media-4cc5628a2ab67772": "2026-12-09T20:52:26Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
