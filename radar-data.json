@@ -1,42 +1,9 @@
 {
-  "updated_at": "2026-12-10T04:33:55Z",
+  "updated_at": "2026-12-10T22:36:13Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 5,
   "baseline": {
-    "items": [
-      {
-        "id": "news-vdab-oct",
-        "category": "sector",
-        "kind": "Arbeidsmarkt",
-        "date": "5 nov 2026",
-        "sort": 20261105,
-        "source": "VDAB",
-        "title": "214.804 werkzoekenden in Vlaanderen eind oktober",
-        "summary": "Het aantal werkzoekenden zonder werk ligt 4% lager dan in oktober 2025. De groep met een uitkeringsaanvraag daalde in dezelfde periode met 23%.",
-        "impact": "Een andere samenstelling van de arbeidsmarkt vraagt om duidelijke begeleiding en lokale kandidatencommunicatie. Niet automatisch een bewijs van minder rekruteringskansen.",
-        "url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-        "topic": "Wat betekenen de nieuwste VDAB-cijfers voor wie werk zoekt in Vlaanderen?",
-        "audience": "kandidaten en werkgevers",
-        "priority": "Hoog",
-        "article_url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-        "ai_analysis": {
-          "samenvatting": "Eind oktober 2026 telde Vlaanderen 214.804 werkzoekenden zonder werk, 4% minder dan een jaar eerder. Het aantal met een uitkeringsaanvraag daalde 23%, terwijl voormalig niet-beroepsactieve werkzoekenden met 23% stegen.",
-          "betekenis": "De cijfers tonen een verschuiving tussen categorieën werkzoekenden, maar zeggen op zichzelf niet hoeveel mensen beschikbaar zijn voor vacatures. Arvastat toont voortaan ook de maand en het kwartaal van uitkeringseindes.",
-          "marketingactie": "Laat een recruiter gemeentecijfers en uitkeringseinddatums in Arvastat controleren vóór lokale jobinformatiecampagnes, en baseer de timing op de actuele cijfers.",
-          "kanttekening": "Controleer de actuele gemeentecijfers en definities. Uitkeringseinddatums zijn momentopnames en kunnen na tewerkstelling of moederschapsrust opschuiven."
-        },
-        "ai_version": 2,
-        "ai_status": "geanalyseerd",
-        "content_score": {
-          "score": 72,
-          "motivatie": "Relevante Vlaamse arbeidsmarktdata met een bruikbare lokale toepassing voor recruiters. De verschuiving tussen categorieën vraagt nuance: de cijfers zeggen niet hoeveel mensen besc",
-          "basis": "geanalyseerde brontekst",
-          "platform": "linkedin",
-          "platformreden": "De cijfers en Arvastat-tip bieden een concreet marktinzicht voor recruiters en werkgevers."
-        },
-        "content_score_version": 2
-      }
-    ],
+    "items": [],
     "alerts": [
       {
         "id": "alert-student",
@@ -201,40 +168,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele, gerichte uitnodiging kan technisch geprofileerde kandidaten snel naar de inschrijving voor de gratis ontmoetingsdag leiden."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-d98c371755b7a",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Met minder dan 3% van de ondernemingen maar meer dan 31% van de werkgelegenheid spelen multinationale groepen een belangrijke rol in België - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakt5YVdjWGpObUdfS3VBUlBrWlBoak9hcFNyaWZMVG1rWF9ydDhVT0ktcklPOUhLNVFnYzluNnNJNFdhbEtPeDgwRlJ0ZEtsbGhhMUY5bkMtN1VERi1fa2pkYUlwZ1RjUFpXS2FOOHZVOGdRWWFidm1rbHJfM3FVTV9jc1lQVzcyLTYtUFcxdENTX1BjZUdJbU5kOVlzZUNMWkpQNFVzMnZJT3lNQkVPeExFbTBVWHFmVkE?oc=5",
-      "topic": "Met minder dan 3% van de ondernemingen maar meer dan 31% van de werkgelegenheid spelen multinationale groepen een belangrijke rol in België - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T10:09:23Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/met-minder-dan-3-van-de-ondernemingen-maar-meer-dan-31-van-de-werkgelegenheid-spelen",
-      "ai_analysis": {
-        "samenvatting": "In 2024 telde België 11.110 multinationale groepen: 2,72% van de juridische eenheden, maar goed voor 31,4% van de werkgelegenheid. Bij groepen met een Belgisch beslissingshoofd was de industrie de grootste sector naar werkgelegenheid.",
-        "betekenis": "Multinationale groepen wegen zwaar door in de Belgische werkgelegenheid, en de industrie is belangrijk binnen de groepen met Belgisch beslissingshoofd. Het artikel geeft geen exact aandeel van de industrie.",
-        "marketingactie": "Maak een LinkedIn-post voor industriële werkgevers met de Statbel-cijfers: multinationale groepen vertegenwoordigen 31,4% van de werkgelegenheid; de industrie is de grootste sector bij groepen met Belgisch beslissingshoofd.",
-        "kanttekening": "Controleer vóór publicatie of de cijfers nog actueel zijn; het artikel vermeldt geen exact werkgelegenheidsaandeel voor de industrie."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 75,
-        "motivatie": "De Statbel-cijfers bieden bruikbare arbeidsmarktcontext en een concrete invalshoek voor industriële werkgevers. De link met kandidaten en lokale kmo’s is indirect, en zonder exact ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De cijfers over werkgelegenheid en industrie bieden relevante marktcontext voor werkgevers; vermeld dat het industrieaandeel niet exact is."
       },
       "content_score_version": 2
     },
@@ -1147,6 +1080,67 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 100
       }
+    },
+    {
+      "id": "live-media-17ec0f1a0ce90feb",
+      "category": "media",
+      "kind": "Algemene media",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "VRT NWS",
+      "title": "Brugge stelt nieuw anti-discriminatieplan voor met 32 actiepunten: praktijktesten op woning- en arbeidsmarkt - VRT",
+      "summary": "Publiek leesbaar nieuwsartikel, automatisch geselecteerd op sectorrelevantie.",
+      "impact": "AI-interpretatie volgt na analyse van de oorspronkelijke brontekst.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/anti-discriminatieplan-brugge/",
+      "article_url": "https://www.vrt.be/vrtnws/nl/2026/12/10/anti-discriminatieplan-brugge/",
+      "topic": "Brugge stelt nieuw anti-discriminatieplan voor met 32 actiepunten: praktijktesten op woning- en arbeidsmarkt - VRT",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Publiek leesbaar artikel · inhoud nog redactioneel controleren",
+      "public_text_verified": true,
+      "first_seen": "2026-12-10T22:36:13Z",
+      "ai_analysis": {
+        "samenvatting": "Brugge stelt samen met middenveldorganisaties een anti-discriminatieplan met 32 actiepunten voor. De stad breidt praktijktesten uit van de huurmarkt naar de arbeidsmarkt.",
+        "betekenis": "Brugge meldt dat mensen met een niet-Vlaams klinkende naam ook bij het zoeken naar werk discriminatie kunnen ervaren. Dat maakt gelijke behandeling in de eerste selectie relevant voor Go4Jobs.",
+        "marketingactie": "Brief het Brugse recruitersteam over vaste, functiegerichte selectiecriteria en laat die toepassen bij de eerste screening van kandidaten.",
+        "kanttekening": "Controleer wanneer de arbeidsmarktpraktijktesten starten en welke aanpak Brugge precies zal hanteren."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
+    },
+    {
+      "id": "live-concurrent-8cafaccc685c6",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "07/12/2026",
+      "sort": 20261207,
+      "source": "Randstad",
+      "title": "employer branding voor kmo’s: zo concurreer je met grote werkgevers.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2NWdmppY1lKSGpQNnJRWFJFc1ZtNVdsR1JXeGt3alVlMVpJSEdnTGp6Q3Y1SE14X2pOdWlUY0N1NnRsbEdpUnN0VVhraWdlRFc1UmxaMDh3enZyLVV5Tk9mRjlpRUdhcURZNFk3VU1UWnpGdm5Gbk9LUkJxaXZWWHExb0p5dURrMHRWREZxNzk2R2RiM1FmR25MRkdWUUE?oc=5",
+      "topic": "employer branding voor kmo’s: zo concurreer je met grote werkgevers.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-10T22:36:13Z",
+      "article_url": "https://www.randstad.be/workforce360/employer-branding/kmos-zo-concurreer-je-met-grote-werkgevers/",
+      "ai_analysis": {
+        "samenvatting": "Kmo’s kunnen zich volgens het artikel onderscheiden met korte lijnen, autonomie en een tastbare bedrijfscultuur. Het adviseert die troeven concreet te tonen in vacatures, op de werken-bij-pagina en sociale media.",
+        "betekenis": "Voor Go4Jobs biedt dit een bruikbare insteek voor kmo-klanten: toon naast de functie-inhoud echte voorbeelden van dagelijkse samenwerking en verantwoordelijkheid.",
+        "marketingactie": "Maak voor één kmo-klant een vacaturevariant met een goedgekeurde medewerkerquote over een concreet voorbeeld van initiatief of impact. Vraag toestemming voor publicatie.",
+        "kanttekening": "Controleer de oorspronkelijke Randstad-studie voor je onderzoeksclaims gebruikt, vooral de genoemde stijgingen tegenover 2025."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 79,
+        "motivatie": "Sterke match met lokale kmo-klanten en een concrete invalshoek: laat in een vacature met toestemming een medewerker tonen hoe die initiatief neemt of impact maakt. Verifieer onderz",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "LinkedIn bereikt kmo-werkgevers en HR-profielen; deel de vacature-invalshoek als praktisch employer-brandingadvies."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1219,9 +1213,11 @@
     "live-concurrent-8b11c9eaa5270": "2026-12-08T03:09:56Z",
     "live-concurrent-a613e7a4dcb1c": "2026-12-08T18:18:31Z",
     "live-media-1eb03a2cabf4fea5": "2026-12-09T20:52:26Z",
-    "live-media-4cc5628a2ab67772": "2026-12-09T20:52:26Z"
+    "live-media-4cc5628a2ab67772": "2026-12-09T20:52:26Z",
+    "live-media-17ec0f1a0ce90feb": "2026-12-10T22:36:13Z",
+    "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z"
   },
-  "new_count": 0,
-  "content_score_backfill_ran": true,
-  "platform_backfill_ran": true
+  "new_count": 2,
+  "content_score_backfill_ran": false,
+  "platform_backfill_ran": false
 }
