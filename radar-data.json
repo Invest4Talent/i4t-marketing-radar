@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T22:36:13Z",
+  "updated_at": "2026-12-11T06:48:05Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 5,
+  "sources_ok": 4,
   "baseline": {
     "items": [],
     "alerts": [
@@ -1106,7 +1106,15 @@
         "kanttekening": "Controleer wanneer de arbeidsmarktpraktijktesten starten en welke aanpak Brugge precies zal hanteren."
       },
       "ai_version": 2,
-      "ai_status": "geanalyseerd"
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 77,
+        "motivatie": "Sterke link met eerlijke aanwerving en eerste selectie. Het Brugse plan is actueel en biedt een concrete invalshoek rond vaste, functiegerichte criteria, maar de precieze aanpak en",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een LinkedIn-post kan werkgevers en HR aanspreken op objectieve, functiegerichte selectiecriteria."
+      },
+      "content_score_version": 2
     },
     {
       "id": "live-concurrent-8cafaccc685c6",
@@ -1217,7 +1225,7 @@
     "live-media-17ec0f1a0ce90feb": "2026-12-10T22:36:13Z",
     "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z"
   },
-  "new_count": 2,
-  "content_score_backfill_ran": false,
-  "platform_backfill_ran": false
+  "new_count": 0,
+  "content_score_backfill_ran": true,
+  "platform_backfill_ran": true
 }
