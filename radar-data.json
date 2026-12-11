@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T06:48:05Z",
+  "updated_at": "2026-12-11T23:25:03Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 4,
+  "sources_ok": 5,
   "baseline": {
     "items": [],
     "alerts": [
@@ -418,50 +418,6 @@
         "platformreden": "Een visuele, lokale Facebook- of Instagram-post kan werkzoekenden snel informeren over de beurs en aanwezige logistieke functies."
       },
       "content_score_version": 2
-    },
-    {
-      "id": "live-sector-1ba5561944b04",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "06/11/2026",
-      "sort": 20261106,
-      "source": "Statbel",
-      "title": "Productiewaarde van de landbouwsector stijgt in 2025 met 2,5% - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkRacUhVSDQ0RlhSWGFiRG9BSnprY1hIZ0lwaXhuZEJkc0NtNTB4T1VHX2dpdUdsRFdkZU1xS0hLVUNHNnV5VVpPUDRldjYyZjllR0ZtaW1Rdnd4NnFyYzdqNHp0RHdpbV9ZczBVMDJNbWhpeC1FcDZJdGxVaWFrT1U5V0hKZUlMWDJvclZPREYybGV3?oc=5",
-      "topic": "Productiewaarde van de landbouwsector stijgt in 2025 met 2,5% - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/productiewaarde-van-de-landbouwsector-stijgt-2025-met-25",
-      "ai_analysis": {
-        "samenvatting": "De definitieve rekeningen tonen dat de productiewaarde van de landbouwsector in 2025 met 2,5% steeg. Dierlijke productie groeide met 7,4%, terwijl groenten en tuinbouwproducten met 9,5% daalden.",
-        "betekenis": "De cijfers tonen uiteenlopende evoluties binnen de landbouw: de groei komt van dierlijke productie, terwijl groenten en tuinbouwproducten terugvallen. Het artikel zegt niets over werkgelegenheid of aanwervingen.",
-        "marketingactie": "Geen directe actie: de productiewaarden leveren op zichzelf geen concrete aanwijzing op voor een aanwervingscampagne van Go4Jobs.",
-        "kanttekening": "Controleer afzonderlijk of er actuele informatie is over vacatures of personeelsnoden in de landbouwsector."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 20,
-        "motivatie": "Landbouwproductie raakt deels aan productie en lokale bedrijven, maar de cijfers geven geen informatie over werkgelegenheid of personeelsnoden. Er is weinig basis voor onderscheide",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Zonder actuele informatie over vacatures of personeelsnoden levert dit geen zinvolle eigen contentinvalshoek op."
-      },
-      "content_score_version": 2,
-      "combined_score": 28,
-      "market_interest": {
-        "theme": "productiejobs",
-        "score": 51,
-        "avg_monthly_searches": 880,
-        "keyword": "productiemedewerker",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 48
-      }
     },
     {
       "id": "live-sector-bdce29a65ddc8",
@@ -1149,6 +1105,74 @@
         "platformreden": "LinkedIn bereikt kmo-werkgevers en HR-profielen; deel de vacature-invalshoek als praktisch employer-brandingadvies."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-d9810037d86f6",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "11/12/2026",
+      "sort": 20261211,
+      "source": "VDAB",
+      "title": "VDAB leidt Waalse werkzoekenden op voor Limburgse knelpuntberoepen",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamNMTGc2RFAyVGV1TUtEQkZKN21ZZG1tYWlnSDRKUVRMY3hXQ19pVWswdVJWZ3ZudlJBNzBrSXZiVWVmVEFQUFVwU2xzX1U1dXA1MUx4SnVjQnVKWGNWMnh4ZkI2VnRLajhORmVtVktRZWRuTDNUaGxCLUZnRFpIUnJ2aVpuMkxxRTR0VDM0LW5MNDNQa2ZlN0duUG1HMFp5S2dWc1RWWmV4b01tNER3MkRPQmE?oc=5",
+      "topic": "VDAB leidt Waalse werkzoekenden op voor Limburgse knelpuntberoepen",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-11T23:25:03Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/vdab-leidt-waalse-werkzoekenden-op-voor-limburgse-knelpuntberoepen",
+      "ai_analysis": {
+        "samenvatting": "VDAB en Forem willen 2.000 Waalse werkzoekenden opleiden voor Vlaamse knelpuntberoepen. In Limburg rondden de eerste zes een opleiding van zes weken tot productieoperator af, inclusief heftruckattest.",
+        "betekenis": "De opleiding biedt Limburgse werkgevers een mogelijke instroomroute voor operatorvacatures. Eén deelnemer kon dankzij het heftruckattest starten met een jaarcontract.",
+        "marketingactie": "Publiceer een LinkedIn-post voor Limburgse productie- en logistieke werkgevers over het zesweekse operatortraject en het heftruckattest, met de vraag aan VDAB of werkgevers kandidaten kunnen bereiken.",
+        "kanttekening": "Controleer bij VDAB of Forem of er nog kandidaten beschikbaar zijn en hoe werkgevers met hen in contact kunnen komen; dat vermeldt het artikel niet."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 82,
+        "motivatie": "Sterk relevant voor Limburgse productie- en logistieke werkgevers: het zesweekse traject en heftruckattest geven een concrete instroominvalshoek. De beperkte eerste groep en onbeke",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een gerichte post kan Limburgse werkgevers informeren en hun interesse in kandidaten peilen; verifieer eerst beschikbaarheid en contactweg bij VDAB of"
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-2292a0b91dc12",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "11/12/2026",
+      "sort": 20261211,
+      "source": "Randstad",
+      "title": "sterk naar werk.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tMmFrYWF6ejJOS2xRTmVHM09YNUlzYTN6dXE2NXlrV0NfajRHV1I1cFJIMV92aklhemV4QlVlRXlJZjZ6eTNWYUV4alBrRFNObXZsSGMzZWg4b3RFUkE?oc=5",
+      "topic": "sterk naar werk.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-11T23:25:03Z",
+      "article_url": "https://www.randstad.be/carriere/sterk-naar-werk/",
+      "ai_analysis": {
+        "samenvatting": "Randstad biedt met Sterk naar Werk persoonlijke 1-op-1-begeleiding op maat, van sollicitatieondersteuning tot samen zoeken naar vacatures. Coaches leggen ook contact met werkgevers en bekijken mogelijke aanpassingen aan taken, werkuren of werkplek.",
+        "betekenis": "Dit artikel positioneert Randstad als begeleider die kandidaten persoonlijk ondersteunt én de brug naar werkgevers legt. Het vermeldt geen resultaten of bewijs van de impact van die aanpak.",
+        "marketingactie": "Bekijk de Go4Jobs-website voor kandidaten en controleer of die duidelijk maakt welke persoonlijke begeleiding Go4Jobs effectief aanbiedt.",
+        "kanttekening": "Controleer eerst welke begeleiding Go4Jobs zelf aanbiedt; neem geen diensten of mogelijke werkplekaanpassingen uit dit Randstad-aanbod over als eigen aanbod."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 38,
+        "motivatie": "Persoonlijke begeleiding naar werk sluit aan bij kandidaten, maar de tekst beschrijft vooral Randstads aanbod en toont geen resultaten. Zonder verificatie van Go4Jobs’ eigen begele",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "Zonder bevestigde informatie over Go4Jobs’ eigen begeleiding is een kandidaatgerichte post of uitleg niet verantwoord te onderbouwen."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1223,9 +1247,11 @@
     "live-media-1eb03a2cabf4fea5": "2026-12-09T20:52:26Z",
     "live-media-4cc5628a2ab67772": "2026-12-09T20:52:26Z",
     "live-media-17ec0f1a0ce90feb": "2026-12-10T22:36:13Z",
-    "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z"
+    "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z",
+    "live-sector-d9810037d86f6": "2026-12-11T23:25:03Z",
+    "live-concurrent-2292a0b91dc12": "2026-12-11T23:25:03Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
