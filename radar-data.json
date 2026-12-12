@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T23:25:03Z",
+  "updated_at": "2026-12-12T06:45:55Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 5,
+  "sources_ok": 4,
   "baseline": {
     "items": [],
     "alerts": [
@@ -103,40 +103,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-abb469e60311f",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "VDAB",
-      "title": "Vacaturebericht oktober 2026",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXBwQ0cwWFJYMmREaEZzQlFtNW9qblQ4aXNvcXpwLXBtUE5IMmtha3lDNDlBeHRXd3FHYkM0OUoxLUJhdGZzN25MbTh0T2FkNDRoa1Ixb1EtQ2FvY1NXQy1DeUo2QXd3ZUMtYWRFZi1Kb25JTVQ1b25rOW9BV19VVkhodw?oc=5",
-      "topic": "Vacaturebericht oktober 2026",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/algemeen/vacaturebericht-oktober-2026",
-      "ai_analysis": {
-        "samenvatting": "VDAB kreeg in de twaalf maanden tot oktober 2026 rechtstreeks 234.053 vacatures gemeld binnen NECzU. Dat is 15% minder dan in de twaalf maanden ervoor en lager dan het dieptepunt van februari 2021.",
-        "betekenis": "De daling slaat op rechtstreeks gemelde vacatures binnen NECzU, niet op uitzendopdrachten. Ze zegt dus niet op zichzelf hoe de vraag naar uitzendkrachten evolueerde.",
-        "marketingactie": "Maak een werkgeverspost met de daling van 15% en vermeld duidelijk dat uitzendopdrachten buiten de telling vallen.",
-        "kanttekening": "Controleer de publicatiedatum en raadpleeg VDAB-statistieken per sector of gemeente voor je de trend toepast op lokale klanten."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 42,
-        "motivatie": "De daling van 15% is relevant voor werkgevers, maar geldt alleen voor rechtstreeks gemelde vacatures binnen NECzU en zegt niets op zichzelf over uitzendopdrachten. De titel verwijs",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij een werkgeversgerichte marktduiding; publiceer pas na controle van de datum en de VDAB-cijfers."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-12efc15a81cbe",
       "category": "sector",
@@ -1173,6 +1139,40 @@
         "platformreden": "Zonder bevestigde informatie over Go4Jobs’ eigen begeleiding is een kandidaatgerichte post of uitleg niet verantwoord te onderbouwen."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-ed0c5be9cc374",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "12/12/2026",
+      "sort": 20261212,
+      "source": "Randstad",
+      "title": "Loonbeleid: reward management als strategische troef",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1J6Y1BZamw3c2hDMWlfZUZJSjlCd1h0ZVBuRXNybnJMR3JiZnVVc2tEYXh6eUFoMzNTaDFUR2x5R2t4M3V1NUlmbU9hekJhdVNGNXowMkZscE9qXzI0aUhGdzFoM1lUNTJIcGlXNDZqdjJVOHA2eTFELUt0UFVtNFVn?oc=5",
+      "topic": "Loonbeleid: reward management als strategische troef",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-12T06:45:55Z",
+      "article_url": "https://www.randstad.be/workforce360/strategic-talent-management/loonbeleid/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel beschrijft hoe een doordacht loonbeleid verloning afstemt op organisatiedoelen, medewerkersverwachtingen en budget. Het noemt duidelijke looncriteria en gedocumenteerde beslissingen als hulpmiddelen bij loontransparantie.",
+        "betekenis": "Voor Go4Jobs biedt het thema loontransparantie een concrete invalshoek om lokale werkgevers aan te spreken: het artikel stelt dat duidelijke criteria loonbeslissingen helpen onderbouwen.",
+        "marketingactie": "Maak een LinkedIn-post voor lokale werkgevers met één praktische vraag: zijn de criteria voor loonbeslissingen binnen je organisatie duidelijk en gedocumenteerd?",
+        "kanttekening": "Controleer de actuele Belgische verplichtingen rond loontransparantie; het artikel noemt de Europese richtlijn, maar werkt de concrete regels niet uit."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "Relevant voor lokale werkgevers en HR, met een bruikbare vraag over duidelijke, gedocumenteerde looncriteria. De informatie blijft algemeen en concrete Belgische verplichtingen ont",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De invalshoek spreekt lokale werkgevers aan en werkt als gesprekstarter over looncriteria; check Belgische verplichtingen vóór publicatie."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1249,9 +1249,10 @@
     "live-media-17ec0f1a0ce90feb": "2026-12-10T22:36:13Z",
     "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z",
     "live-sector-d9810037d86f6": "2026-12-11T23:25:03Z",
-    "live-concurrent-2292a0b91dc12": "2026-12-11T23:25:03Z"
+    "live-concurrent-2292a0b91dc12": "2026-12-11T23:25:03Z",
+    "live-concurrent-ed0c5be9cc374": "2026-12-12T06:45:55Z"
   },
-  "new_count": 2,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
