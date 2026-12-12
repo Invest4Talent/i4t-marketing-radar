@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:45:55Z",
+  "updated_at": "2026-12-12T22:06:43Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -168,40 +168,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een korte, visuele regionale aankondiging kan Diestse kandidaten gericht naar de jobbeurs wijzen."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-24db91d59835c",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "Randstad",
-      "title": "hr actuapodcast: de arbeidsmarkt verandert, maar veranderen we snel genoeg mee",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRXN1F1T3U5eU5Kb0lwcjQ3Z1BDcVVVQ0FmT1haLVhlR3FYYzEtZFpocjhlNUZEWlhxTUJsajc5SllHS0tabHZQck5FaVhNemZlMTBRSmI2UURNVUc4clNzT3NCUlNWZkZBMDBjc2lwbGhmaHlLV2taNmhGQ0pjTkg3MHd0ellPTW1oY0xaRlJHR2d2LXozN3VxY3VyUDF3UHlaY1MtQXVxRTJpbXgyN3cxVGxQLThzZ3Jwa0pB?oc=5",
-      "topic": "hr actuapodcast: de arbeidsmarkt verandert, maar veranderen we snel genoeg mee",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-13T14:36:37Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/hr-actuapodcast-arbeidsmarkt-verandert-veranderen-we-snel/",
-      "ai_analysis": {
-        "samenvatting": "De podcast bespreekt zes actuele HR-thema’s, waaronder de verschuiving van vaste functies naar wendbare skills en de groeiende verantwoordelijkheid van werkgevers. Ook komen onbenut talent en schaarser wordende loonsverhogingen aan bod.",
-        "betekenis": "De aandacht voor wendbare skills en human skills biedt een concreet aanknopingspunt om met werkgevers te praten over hoe zij talent beoordelen, los van vaste functietitels.",
-        "marketingactie": "Maak een LinkedIn-post over de verschuiving naar wendbare skills en human skills, met één vraag aan lokale werkgevers over hoe zij die vaardigheden herkennen bij kandidaten.",
-        "kanttekening": "Controleer de podcastinhoud en de genoemde salarisstudie; de artikeltekst geeft geen verdere details of cijfers."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 68,
-        "motivatie": "Wendbare en menselijke vaardigheden bieden een bruikbare invalshoek voor gesprekken met lokale werkgevers. De context bevat weinig details of cijfers en vraagt om verificatie.",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De invalshoek richt zich op werkgevers en HR: vraag hoe lokale werkgevers human skills bij kandidaten herkennen."
       },
       "content_score_version": 2
     },
@@ -1173,6 +1139,40 @@
         "platformreden": "De invalshoek spreekt lokale werkgevers aan en werkt als gesprekstarter over looncriteria; check Belgische verplichtingen vóór publicatie."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-316d4ff2e4e01",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Werkgelegenheid en werkloosheid - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmFZZE5id1BBQ2N0OXFCZ0Q0R0RFVGFQSnZPdHQxbndQRnFlOURHeV83QWNyRGdvUDBPWWV4Q3duNS1EQVloUE40N3VnUEVxTVhfN1p6WWJVYVMtWTRnUmlGUHRYT2ZSdl9EU0FDWnZBMWRUMWYxcWdwZmFsOW5ta1FSQl81THhMSUw1b0g4RTdpcU9sclpORw?oc=5",
+      "topic": "Werkgelegenheid en werkloosheid - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-12T22:06:43Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/werkgelegenheid-en-werkloosheid",
+      "ai_analysis": {
+        "samenvatting": "In Vlaanderen steeg de werkloosheidsgraad van 4,0% naar 4,9% in T3 2026; de Belgische werkloosheidsgraad kwam uit op 6,7%. Bij 15- tot 24-jarigen steeg die van 18,2% naar 22,1%.",
+        "betekenis": "De stijging van de jeugdwerkloosheid biedt Go4Jobs een concrete aanleiding om instapvacatures bij jonge werkzoekenden onder de aandacht te brengen. De cijfers zeggen niet of die stijging ook geldt voor productie of logistiek.",
+        "marketingactie": "Maak een korte Vlaamse socialmediapostreeks die instapvacatures van Go4Jobs-klanten onder de aandacht brengt bij jonge werkzoekenden en vermeld dat de jeugdwerkloosheid 22,1% bedroeg in T3 2026.",
+        "kanttekening": "Controleer publicatiedatum en betrouwbaarheidsintervallen: dit zijn steekproefschattingen. Statbel raadt aan trends over meerdere kwartalen te beoordelen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 65,
+        "motivatie": "De jeugdwerkloosheidscijfers bieden een relevante aanleiding om instapvacatures bij jonge Vlaamse werkzoekenden onder de aandacht te brengen. De cijfers zijn niet specifiek voor pr",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een korte, visuele postreeks past bij jonge kandidaten en kan instapvacatures van Go4Jobs-klanten rechtstreeks onder de aandacht brengen."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1250,7 +1250,8 @@
     "live-concurrent-8cafaccc685c6": "2026-12-10T22:36:13Z",
     "live-sector-d9810037d86f6": "2026-12-11T23:25:03Z",
     "live-concurrent-2292a0b91dc12": "2026-12-11T23:25:03Z",
-    "live-concurrent-ed0c5be9cc374": "2026-12-12T06:45:55Z"
+    "live-concurrent-ed0c5be9cc374": "2026-12-12T06:45:55Z",
+    "live-sector-316d4ff2e4e01": "2026-12-12T22:06:43Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
