@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:35:18Z",
+  "updated_at": "2026-12-15T01:33:39Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -103,40 +103,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-12efc15a81cbe",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "VDAB",
-      "title": "Ontmoetingdag brengt maritieme talenten en werkgevers samen op 18 november in Zeebrugge",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0ZjN1F4WUEwUy03MzZIZVB5XzJ1NC1ERjBMdllXUnhsTm0wLVlDUEQ2M0F1MGk2akh6aFRBVlJNT0ZqdGNzX0JWTVota3pybXgtMl96aHlYNExicndTSV9RUlQwN1EwT0lzbVBPdHZXaUV6MmxnMlRnVEdfQWdTZEpxUUUtYWhXTFBlbXAtQU9uRlM2OEtLaVZfUTJ0R1M3SXgyb0ZJWGJ1WlZCTkNGWm9HSU4ybGlEZVE?oc=5",
-      "topic": "Ontmoetingdag brengt maritieme talenten en werkgevers samen op 18 november in Zeebrugge",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/west-vlaanderen/ontmoetingdag-brengt-maritieme-talenten-en-werkgevers-samen-op",
-      "ai_analysis": {
-        "samenvatting": "VDAB organiseert op 18 november 2026 in Zeebrugge een gratis ontmoetingsdag voor technisch talent en werkgevers uit de maritieme en offshoresector. Het programma omvat panelgesprekken, speeddates en een kennismaking met nieuwe technologieën.",
-        "betekenis": "Deelnemende werkgevers zijn onder meer Jan De Nul, DEME en Exmar. Dit kan interessant zijn voor Go4Jobs-kandidaten met een technisch profiel die een job in de maritieme sector overwegen.",
-        "marketingactie": "Deel de VDAB-uitnodiging gericht met technisch geprofileerde kandidaten die interesse tonen in maritiem werk, en verwijs naar de inschrijving voor de gratis ontmoetingsdag.",
-        "kanttekening": "Controleer vóór verspreiding of inschrijven nog mogelijk is en of datum, locatie en programma ongewijzigd zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 73,
-        "motivatie": "Een concrete, gratis ontmoetingsdag in Zeebrugge is relevant voor technisch geprofileerde kandidaten die maritiem werk overwegen. De bekende werkgevers en speeddates bieden een dui",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een visuele, gerichte uitnodiging kan technisch geprofileerde kandidaten snel naar de inschrijving voor de gratis ontmoetingsdag leiden."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-e6f3d844f96b9",
       "category": "sector",
@@ -1173,6 +1139,40 @@
         "platformreden": "Een korte, visuele postreeks past bij jonge kandidaten en kan instapvacatures van Go4Jobs-klanten rechtstreeks onder de aandacht brengen."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-e0c26de6979f7",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Demografie van de werkgevers in de profitsector - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHNkVnJGT1dNQ0F1RDlCRkNBcE5WY2tHdkVyb3M0NjdkYlFGaXVKMS1hbGYxRlBTd00wamZIQjhmOUt2cmZTRnc3c1FocGpIRHdnaWQwejZ6OU9hdlc4SFVuN2pzTVZlUWdPdlk1aUhaQXVSQkJaMUNlbzVTYjZoSnk0YTJ6TmJTNFdXajc2d2pFaTI5bzdGeHdZWGZ4VENucHAzS3FOSGd1eDhmSHNvZGJWRVdJLXNkYS1KNHd3?oc=5",
+      "topic": "Demografie van de werkgevers in de profitsector - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-15T01:33:39Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/ondernemingen/demografie-van-ondernemingen/demografie-van-de-werkgevers-de-profitsector",
+      "ai_analysis": {
+        "samenvatting": "In 2024 waren er 201.480 werkgevers in de Belgische industrie en marktdiensten, met samen 3.129.227 werknemers. Er kwamen 7.354 nieuwe werkgevers bij; de cijfers over stopzettingen zijn voorlopig.",
+        "betekenis": "De 7.354 nieuwe werkgevers namen samen 23.829 mensen in dienst. Dat toont aan dat er in deze sector werkgevers bijkwamen, maar zegt niets over vacatures of de regionale spreiding.",
+        "marketingactie": "Maak een korte socialmediapost met de 7.354 nieuwe werkgevers en 23.829 tewerkgestelde personen in 2024; vermeld duidelijk dat het om België en industrie en marktdiensten gaat.",
+        "kanttekening": "Controleer de regionale en sectorale uitsplitsing voor je de cijfers toepast op lokale Go4Jobs-kantoren. De cijfers over stopzettingen zijn voorlopig."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 60,
+        "motivatie": "Belgische cijfers bieden een bruikbaar werkgeversinzicht, maar zeggen niets over vacatures of lokale spreiding. De cijfers zijn bovendien beperkt tot 2024.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De cijfers zijn vooral relevant als marktinzicht voor werkgevers; vermeld de Belgische scope en trek geen lokale conclusies."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1251,9 +1251,11 @@
     "live-sector-d9810037d86f6": "2026-12-11T23:25:03Z",
     "live-concurrent-2292a0b91dc12": "2026-12-11T23:25:03Z",
     "live-concurrent-ed0c5be9cc374": "2026-12-12T06:45:55Z",
-    "live-sector-316d4ff2e4e01": "2026-12-12T22:06:43Z"
+    "live-sector-316d4ff2e4e01": "2026-12-12T22:06:43Z",
+    "live-concurrent-e67a37b5c6161": "2026-12-15T01:33:39Z",
+    "live-sector-e0c26de6979f7": "2026-12-15T01:33:39Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
