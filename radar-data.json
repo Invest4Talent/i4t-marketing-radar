@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T12:58:21Z",
+  "updated_at": "2026-12-17T18:38:24Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 3,
+  "sources_ok": 4,
   "baseline": {
     "items": [],
     "alerts": [
@@ -272,50 +272,6 @@
         "platformreden": "Een visuele, lokale Facebook- of Instagram-post kan werkzoekenden snel informeren over de beurs en aanwezige logistieke functies."
       },
       "content_score_version": 2
-    },
-    {
-      "id": "live-sector-bdce29a65ddc8",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXc1VF9pNzFKMTFrc3dsamNhQncyV2t4TjJVV3haNVNwdU1LVE9ZTTJZenRuRGlCQWtpVHJsb3BqRHZKTjFBRl9rQUdBVzI4Z05uLWk4bDZOYWdsOG1jTFFlTm9DbEVLZWpmQzR3TUlqU2Y3TnppRUF6R1JHUkhGX3Z0dWxpYU1WcXdqZndNRTFRa0x5UjZIc0lhTzh0YTdlQlloR1VNcHBVSC1tVEZ4M3VNQjA?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-23T10:34:58Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/totale-productie-de-marktgeorienteerde-sectoren",
-      "ai_analysis": {
-        "samenvatting": "De totale productie in marktgeoriënteerde sectoren steeg in augustus 2026 met 0,6% tegenover augustus 2025. De industrie daalde 7,1% op jaarbasis en 5,1% tegenover juli; de cijfers voor juli en augustus zijn voorlopig.",
-        "betekenis": "De productiedaling in de industrie is relevant voor Go4Jobs’ focus op productie, maar zegt op zich niets over de personeelsvraag. De stijging van de totale productie komt niet overeen met de trend in de industrie.",
-        "marketingactie": "Bezorg industriële klanten de Statbel-cijfers en vraag gericht of de productiedaling hun personeelsplanning beïnvloedt.",
-        "kanttekening": "Controleer de definitieve cijfers zodra die beschikbaar zijn; productie-indexen meten geen vacatures of personeelsbehoefte."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 68,
-        "motivatie": "De industriële productiedaling is relevant voor productiebedrijven en actueel, maar zegt niets rechtstreeks over personeelsvraag. Een gerichte vraag aan klanten biedt een bruikbare",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De cijfers bieden een actuele marktinvalshoek voor industriële werkgevers, met ruimte om klanten naar de impact op hun personeelsplanning te vragen."
-      },
-      "content_score_version": 2,
-      "combined_score": 64,
-      "market_interest": {
-        "theme": "productiejobs",
-        "score": 51,
-        "avg_monthly_searches": 880,
-        "keyword": "productiemedewerker",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 48
-      }
     },
     {
       "id": "live-media-0d9c5aeaa82595ec",
@@ -1153,6 +1109,51 @@
         "platformreden": "Een werkgeversgerichte post kan de regionale kans op contact met operatoren en logistiek medewerkers belichten, na verificatie van de beurs."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-media-19556c13952c8d75",
+      "category": "media",
+      "kind": "Algemene media",
+      "date": "17/12/2026",
+      "sort": 20261217,
+      "source": "VRT NWS",
+      "title": "Geen groei zonder flexijobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
+      "summary": "Publiek leesbaar nieuwsartikel, automatisch geselecteerd op sectorrelevantie.",
+      "impact": "AI-interpretatie volgt na analyse van de oorspronkelijke brontekst.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/flexi-jobs-houden-belgische-arbeidsmarkt-recht/",
+      "article_url": "https://www.vrt.be/vrtnws/nl/2026/12/17/flexi-jobs-houden-belgische-arbeidsmarkt-recht/",
+      "topic": "Geen groei zonder flexijobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Publiek leesbaar artikel · inhoud nog redactioneel controleren",
+      "public_text_verified": true,
+      "first_seen": "2026-12-17T18:38:24Z",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal daalde het aantal jobs zonder flexi-jobs met 0,8% op jaarbasis. De groei van flexi-jobs bedroeg 23,7%, met 50.200 extra jobs; transport was goed voor bijna een vijfde van die groei.",
+        "betekenis": "De jobgroei mét flexi-jobs verbergt volgens de RSZ een daling van de reguliere tewerkstelling. Dat is specifiek zichtbaar in onder meer vervoer, waar flexi-jobs de lichte groei mee verklaren.",
+        "marketingactie": "Laat accountmanagers hun transportklanten bevragen of flexi-jobs een daling van hun reguliere personeelsbehoefte verhullen, en bespreek daarna hun concrete aanwervingsnoden.",
+        "kanttekening": "Controleer bij de RSZ de cijfers, periode en sectorverdeling vóór extern gebruik; het artikel geeft geen cijfers over Go4Jobs-klanten."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 84,
+        "motivatie": "Sterke link met flexibele arbeid en transport: de cijfers bieden een concrete aanleiding om werkgevers te bevragen over hun reguliere personeelsnoden. Verifieer cijfers en periode ",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "LinkedIn past bij een marktinzichtenpost voor werkgevers en HR, met transportklanten als concrete gesprekspartner."
+      },
+      "content_score_version": 2,
+      "combined_score": 88,
+      "market_interest": {
+        "theme": "flexi-jobs",
+        "score": 100,
+        "avg_monthly_searches": 49500,
+        "keyword": "flexi job",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 100
+      }
     }
   ],
   "first_seen_ids": {
@@ -1236,9 +1237,10 @@
     "live-sector-e0c26de6979f7": "2026-12-15T01:33:39Z",
     "live-media-0c33b782fb98e57b": "2026-12-16T02:17:36Z",
     "live-concurrent-fcfbb5300fb70": "2026-12-17T12:58:21Z",
-    "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z"
+    "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z",
+    "live-media-19556c13952c8d75": "2026-12-17T18:38:24Z"
   },
-  "new_count": 2,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
