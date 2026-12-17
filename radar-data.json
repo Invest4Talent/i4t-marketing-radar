@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T21:55:18Z",
+  "updated_at": "2026-12-17T12:58:21Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 4,
+  "sources_ok": 3,
   "baseline": {
     "items": [],
     "alerts": [
@@ -136,50 +136,6 @@
         "platformreden": "Een korte, visuele regionale aankondiging kan Diestse kandidaten gericht naar de jobbeurs wijzen."
       },
       "content_score_version": 2
-    },
-    {
-      "id": "live-sector-88b4c5aefb365",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXc1VF9pNzFKMTFrc3dsamNhQncyV2t4TjJVV3haNVNwdU1LVE9ZTTJZenRuRGlCQWtpVHJsb3BqRHZKTjFBRl9rQUdBVzI4Z05uLWk4bDZOYWdsOG1jTFFlTm9DbEVLZWpmQzR3TUlqU2Y3TnppRUF6R1JHUkhGX3Z0dWxpYU1WcXdqZndNRTFRa0x5UjZIc0lhTzh0YTdlQlloR1VNcHBVSC1tVEZ4M3VNQjA?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/totale-productie-de-marktgeorienteerde-sectoren",
-      "ai_analysis": {
-        "samenvatting": "In augustus 2026 lag de totale productie 0,6% hoger dan een jaar eerder. De industriële productie daalde op jaarbasis met 7,1% en tegenover juli met 5,1%.",
-        "betekenis": "De daling in de industrie is een concreet signaal om bij productiebedrijven de evolutie van hun personeelsnoden op te volgen. De cijfers tonen op zich niet aan dat de vraag naar uitzendkrachten verandert.",
-        "marketingactie": "Peil bij enkele productieklanten naar hun personeelsplanning en verwijs daarbij naar de gemelde daling van 7,1% op jaarbasis in de industriële productie.",
-        "kanttekening": "De cijfers voor juli en augustus 2026 zijn voorlopig; controleer de definitieve resultaten voor je ze extern gebruikt."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 64,
-        "motivatie": "Relevante productiecijfers bieden een aanleiding voor gesprek met werkgevers, maar zeggen niets rechtstreeks over de vraag naar uitzendkrachten. De cijfers zijn voorlopig.",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De cijfers zijn vooral relevant als marktcontext voor productiebedrijven en een voorzichtige vraag over hun personeelsplanning."
-      },
-      "content_score_version": 2,
-      "combined_score": 61,
-      "market_interest": {
-        "theme": "productiejobs",
-        "score": 51,
-        "avg_monthly_searches": 880,
-        "keyword": "productiemedewerker",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 48
-      }
     },
     {
       "id": "live-sector-e09bcb249548c",
@@ -519,50 +475,6 @@
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 100
-      }
-    },
-    {
-      "id": "live-sector-2aa68eb68cbdb",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - augustus 2026 - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFlsU2t1SjZCdWhtd1d2empXcGVwR1c1RFE2RmpPVmZZdnVDdEhtSzRtZkQ3U0ZvS3lxSXphQzM1V2tMTWpnUy1tN1JnOGlGbkMtSVdxVTF6cmRlZjh2ZC1UTWZXcWItNTJkMXVWQkJReksyN3VDckZNZnhzcXU3dVdGNnE5bXhDNkxJdEZOT0lJVk1WVU1DVnZhcw?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - augustus 2026 - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-25T09:23:32Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/totale-productie-de-marktgeorienteerde-sectoren-augustus-2026",
-      "ai_analysis": {
-        "samenvatting": "De totale productie steeg in augustus 2026 met 0,6% tegenover een jaar eerder. De industrie daalde 7,1% op jaarbasis en 5,1% tegenover juli; de cijfers zijn voorlopig.",
-        "betekenis": "De daling in de industrie kan aanleiding zijn om bij productieklanten hun personeelsbehoefte te toetsen. Productiecijfers tonen op zich niet aan hoe de vraag naar personeel evolueert.",
-        "marketingactie": "Neem contact op met enkele productieklanten en vraag hoe de industriële productiedaling van 7,1% hun personeelsplanning beïnvloedt.",
-        "kanttekening": "De cijfers voor juli en augustus zijn voorlopig; controleer ze bij Statbel zodra definitieve resultaten beschikbaar zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 62,
-        "motivatie": "De industriële productiedaling is relevant voor productiebedrijven, maar zegt op zichzelf niets over personeelsvraag. Voorlopige cijfers vragen om nuance; de concrete invalshoek is",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De cijfers bieden een genuanceerde aanleiding voor een werkgeversgerichte vraag over productie en personeelsplanning."
-      },
-      "content_score_version": 2,
-      "combined_score": 59,
-      "market_interest": {
-        "theme": "productiejobs",
-        "score": 51,
-        "avg_monthly_searches": 880,
-        "keyword": "productiemedewerker",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 48
       }
     },
     {
@@ -1173,6 +1085,74 @@
         "platformreden": "De cijfers zijn vooral relevant als marktinzicht voor werkgevers; vermeld de Belgische scope en trek geen lokale conclusies."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-fcfbb5300fb70",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "09/12/2026",
+      "sort": 20261209,
+      "source": "Randstad",
+      "title": "reële loongroei in technologiesector ligt nagenoeg stil.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcW4weUctUEE2bFpsd0FqaXY0TldwcjY2bmdUenI0NTdMSE9McFJfcTlzWF9JODNjLUZzRzYzWXl4RzdfaGs5R3lURVRoRzdseVZHSDV2djFSemFYbkhiQVZ5Wk5yaEVMcF91aUNsVWFZeW5XbnlIYzgxUC12a25jOFhpR18xZWIzeGFKRXdIam9hZC1tNkVraA?oc=5",
+      "topic": "reële loongroei in technologiesector ligt nagenoeg stil.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-17T12:58:21Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/reele-loongroei-technologiesector-ligt-nagenoeg-stil/",
+      "ai_analysis": {
+        "samenvatting": "In de technologiesector bedraagt de mediane salarisstijging 2,21% inclusief indexatie, maar 0,12% exclusief indexatie. 49% kreeg geen individuele opslag bovenop de index.",
+        "betekenis": "Dit wijst op selectieve loonopslag in tech; de cijfers zeggen niet hoe lonen evolueren in productie, logistiek of lokale kmo’s waar Go4Jobs op focust.",
+        "marketingactie": "Geen directe actie: het artikel gaat over de technologiesector en biedt geen onderbouwde aanleiding voor een Go4Jobs-campagne in productie of logistiek.",
+        "kanttekening": "Controleer de onderzoeksomvang: het artikel noemt zowel 37.610 als meer dan 375.000 onderzochte salarispakketten."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 18,
+        "motivatie": "De cijfers zijn concreet, maar gaan over technologie en zeggen niets over lonen in productie, logistiek of lokale kmo’s. De onduidelijke onderzoeksomvang maakt ze bovendien lastig ",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "Geen onderbouwde invalshoek voor de Go4Jobs-doelgroep; de cijfers betreffen alleen technologie en de onderzoeksomvang is onduidelijk."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-9611db0f16eff",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "08/12/2026",
+      "sort": 20261208,
+      "source": "VDAB",
+      "title": "Vynova: oriëntatiebeurs voor ex-werknemers op 13 januari",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEk3RTlEckEyWkxrRHNvWlZUNk5DSnZxdmJ4dnlYeXU3YXhSMFJBeG0yVnFSYzU0RV9CRVpvZkRKbGtMcUpEdks3NGVicFE1Z2FaMExFZ3dZcjVrYlQ2NUM0VWVTdkltSHFocnI5RThRTkNOUEZ3ODdlT2ZJa2h1NHhFNXBNbVgycXBSSW1TejZrTHZEZVhCZDRTZE9kUzh1aWFiSHBB?oc=5",
+      "topic": "Vynova: oriëntatiebeurs voor ex-werknemers op 13 januari",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-17T12:58:21Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/vynova-orientatiebeurs-voor-ex-werknemers-op-13-januari",
+      "ai_analysis": {
+        "samenvatting": "Na het faillissement van Vynova verloren 530 vaste medewerkers hun job. VDAB, Hura en Tessenderlo-Ham organiseren op 13 januari een oriëntatiebeurs met regionale werkgevers en informatie over opleidingen.",
+        "betekenis": "Onder de getroffen profielen zijn operatoren en logistiek medewerkers. De beurs biedt regionale werkgevers een kans om met deze werkzoekenden in contact te komen.",
+        "marketingactie": "Neem contact op met VDAB of Hura om te vragen of Go4Jobs kan deelnemen en vacatures voor operatoren of logistiek medewerkers kan voorstellen.",
+        "kanttekening": "Controleer het jaartal, de actuele status van de beurs en of deelname voor werkgevers nog mogelijk is."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 66,
+        "motivatie": "Sterke regionale match met operatoren, logistiek en werkgevers. De beurs biedt een concrete invalshoek, maar het jaartal, de actuele status en deelnamekansen zijn onzeker.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een werkgeversgerichte post kan de regionale kans op contact met operatoren en logistiek medewerkers belichten, na verificatie van de beurs."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1254,9 +1234,11 @@
     "live-sector-316d4ff2e4e01": "2026-12-12T22:06:43Z",
     "live-concurrent-e67a37b5c6161": "2026-12-15T01:33:39Z",
     "live-sector-e0c26de6979f7": "2026-12-15T01:33:39Z",
-    "live-media-0c33b782fb98e57b": "2026-12-16T02:17:36Z"
+    "live-media-0c33b782fb98e57b": "2026-12-16T02:17:36Z",
+    "live-concurrent-fcfbb5300fb70": "2026-12-17T12:58:21Z",
+    "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
