@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:38:24Z",
+  "updated_at": "2026-12-18T12:40:24Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -103,40 +103,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-e6f3d844f96b9",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "13/11/2026",
-      "sort": 20261113,
-      "source": "VDAB",
-      "title": "VDAB brengt lokaal talent en werkgevers samen op jobbeurs Diest",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDNGX2V3QXFJWU1qU05qblBaeVdtbXdVRFozQkE5Q25sMFBWYzZySE9lTHZtenhoNm1RRVBJVFhwVmVoNDRnbzdaYmc2T0J3U0E5a3RyR0F0M1pVZExhSzBTemVEaC1jOFdPMnYyaWVhR2p4dG9BVjFjTVpxdzVBeHpjbHk1TERCdU00Z01CMDltOW9vSFlGbkhzQkdmcFB0YkN4Qng1bk12MWNEUXlkYXdQenRaZVd1R2c?oc=5",
-      "topic": "VDAB brengt lokaal talent en werkgevers samen op jobbeurs Diest",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-13T14:36:37Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/vlaams-brabant/vdab-brengt-lokaal-talent-en-werkgevers-samen-op-jobbeurs-diest",
-      "ai_analysis": {
-        "samenvatting": "VDAB organiseert op 10 november van 13 tot 16 uur een gratis jobbeurs in Diest, waar werkzoekenden rechtstreeks werkgevers kunnen ontmoeten. Magazijnmedewerker en productiemedewerker zijn populaire beroepen bij de lokale arbeidsreserve.",
-        "betekenis": "De jobbeurs sluit aan bij kandidaten in Diest die werk zoeken als magazijn- of productiemedewerker. Rechtstreeks contact met werkgevers kan hen helpen vacatures te ontdekken en hun talent te tonen.",
-        "marketingactie": "Deel de VDAB-jobbeurs gericht met kandidaten uit de regio Diest die interesse hebben in magazijn- of productiewerk, en verwijs naar inschrijven vooraf of ter plaatse.",
-        "kanttekening": "Controleer het jaartal en de actuele eventinformatie vóór publicatie; het artikel vermeldt geen deelname van Go4Jobs."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 59,
-        "motivatie": "Sterke regionale match voor kandidaten in magazijn- en productiewerk, met direct bruikbare eventinformatie. De datum is niet gejaard en actualiteit moet worden gecontroleerd; zonde",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een korte, visuele regionale aankondiging kan Diestse kandidaten gericht naar de jobbeurs wijzen."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-e09bcb249548c",
       "category": "sector",
@@ -1117,12 +1083,12 @@
       "date": "17/12/2026",
       "sort": 20261217,
       "source": "VRT NWS",
-      "title": "Geen groei zonder flexijobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
+      "title": "Geen groei zonder flexi-jobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
       "summary": "Publiek leesbaar nieuwsartikel, automatisch geselecteerd op sectorrelevantie.",
       "impact": "AI-interpretatie volgt na analyse van de oorspronkelijke brontekst.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/flexi-jobs-houden-belgische-arbeidsmarkt-recht/",
       "article_url": "https://www.vrt.be/vrtnws/nl/2026/12/17/flexi-jobs-houden-belgische-arbeidsmarkt-recht/",
-      "topic": "Geen groei zonder flexijobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
+      "topic": "Geen groei zonder flexi-jobs: \"Ze maskeren een daling bij klassieke tewerkstelling\" - VRT",
       "audience": "kandidaten en werkgevers",
       "priority": "Te beoordelen",
       "verification": "Publiek leesbaar artikel · inhoud nog redactioneel controleren",
@@ -1145,6 +1111,50 @@
       },
       "content_score_version": 2,
       "combined_score": 88,
+      "market_interest": {
+        "theme": "flexi-jobs",
+        "score": 100,
+        "avg_monthly_searches": 49500,
+        "keyword": "flexi job",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 100
+      }
+    },
+    {
+      "id": "live-concurrent-56af10a1f0cc3",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "04/12/2026",
+      "sort": 20261204,
+      "source": "Randstad",
+      "title": "een flexijobber aanwerven: wat betekent dit voor jou?",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXpreDU2UlRMWXZTZDc0RlZaRDg2cU11amNqUG54cmViOXFxQXQ3TGJFTVZMZVFGZVZjd0xES2dNa0FGdzlSa0tMUlk3cFRLa0xERFJqYVhlMVVQNkx4NDRTTElQb0dqTmJpQkluVnNhRk44NFVRaVlTdDkxWHhHc2xCMmZSWkhYTU9OeWc3ZmNHZmp1X1ZxbTlSVTB6UQ?oc=5",
+      "topic": "een flexijobber aanwerven: wat betekent dit voor jou?",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-18T12:40:24Z",
+      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/een-flexijobber-aanwerven-win-win/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel stelt dat werkgevers voor flexijobs 28% werkgeversbijdrage betalen en flexi-jobbers flexibel kunnen inzetten bij piekdrukte. Vanaf 1 juli 2026 zouden flexi-jobs uitbreiden naar bijna alle sectoren, met mogelijke opt-out per sector.",
+        "betekenis": "De aangekondigde uitbreiding kan lokale werkgevers aanleiding geven flexi-inzet te verkennen. Of dat kan, hangt volgens het artikel af van de sectorale opt-out.",
+        "marketingactie": "Maak een korte werkgeverspost over flexi-inzet bij piekdrukte, met de aangekondigde uitbreiding vanaf 1 juli 2026 en een oproep om de sectorale opt-out te controleren.",
+        "kanttekening": "Controleer vóór publicatie de ingangsdatum, actuele sectorale opt-outs en bijdragevoet bij officiële bronnen; het artikel vermeldt regels die per sector kunnen verschillen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 78,
+        "motivatie": "Relevant voor lokale werkgevers die piekdrukte opvangen. De aangekondigde uitbreiding biedt een concrete invalshoek, maar de regels en datum moeten vóór publicatie officieel worden",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "LinkedIn bereikt werkgevers en HR met een praktische kijk op flexibele personeelsinzet en sectorale aandachtspunten."
+      },
+      "content_score_version": 2,
+      "combined_score": 84,
       "market_interest": {
         "theme": "flexi-jobs",
         "score": 100,
@@ -1238,7 +1248,8 @@
     "live-media-0c33b782fb98e57b": "2026-12-16T02:17:36Z",
     "live-concurrent-fcfbb5300fb70": "2026-12-17T12:58:21Z",
     "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z",
-    "live-media-19556c13952c8d75": "2026-12-17T18:38:24Z"
+    "live-media-19556c13952c8d75": "2026-12-17T18:38:24Z",
+    "live-concurrent-56af10a1f0cc3": "2026-12-18T12:40:24Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
