@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:53:01Z",
+  "updated_at": "2026-12-20T12:09:28Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -134,40 +134,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "geen",
         "platformreden": "Geen zinvolle invalshoek voor Go4Jobs’ kandidaten- of werkgeverskanalen: het onderwerp draait om horeca."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-63c87d28e1da0",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "13/11/2026",
-      "sort": 20261113,
-      "source": "VDAB",
-      "title": "Faillissement Vynova: VDAB organiseert extra zitdagen voor getroffen werknemers",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1FRSFUyam5TS28zanZKdWdnTGlXcUMxdUFSZ1UxNnB5T1RuQjkzb0lScnFpNmF1VWJUR2lUR1lUVy1lTEJRbHcxVlNKTmw1MVVURWpFS3ZRNWtsODYwVTV0dUF2VnlQQjFuXzRUTm5vd1d2a1NCQnB5X2p0RWVZaUo1MUpNV1ZRM04xZWQyVHNhTWhQM1dHOHVjdEljMkJtMWRMQ3JlU2drcFAxRE9ZTHdjNUs2UQ?oc=5",
-      "topic": "Faillissement Vynova: VDAB organiseert extra zitdagen voor getroffen werknemers",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-17T12:00:14Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/faillissement-vynova-vdab-organiseert-extra-zitdagen-voor-getroffen",
-      "ai_analysis": {
-        "samenvatting": "VDAB organiseert extra zitdagen in Tessenderlo-Ham voor ongeveer 600 werknemers die hun job verliezen door het faillissement van Vynova. Volgens het artikel moesten zij zich vóór 26 november inschrijven als werkzoekende.",
-        "betekenis": "De zitdagen tonen dat er in de regio Tessenderlo-Ham een grote groep werknemers uit een chemiebedrijf werk zoekt. Dat biedt Go4Jobs een concrete aanleiding om lokale jobmogelijkheden te verkennen voor getroffen werknemers.",
-        "marketingactie": "Neem contact op met VDAB Limburg om af te stemmen of Go4Jobs getroffen Vynova-werknemers kan uitnodigen voor een vrijblijvende intake over lokale vacatures.",
-        "kanttekening": "Controleer of de inschrijvingsdeadline en zitdagen nog actueel zijn en stem elk contact met werknemers af met VDAB."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 67,
-        "motivatie": "Concrete regionale aanleiding en duidelijke doelgroep, maar de deadline en zitdagen kunnen verouderd zijn. Zonder bevestigde vacatures of actuele details blijft de content beperkt;",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij een lokaal arbeidsmarktverhaal en afstemming met VDAB en werkgevers, zonder onbevestigde vacatures aan kandidaten te beloven."
       },
       "content_score_version": 2
     },
@@ -605,7 +571,7 @@
       "combined_score": 33,
       "market_interest": {
         "theme": "productiejobs",
-        "score": 51,
+        "score": 52,
         "avg_monthly_searches": 880,
         "keyword": "productiemedewerker",
         "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
@@ -1164,6 +1130,40 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 100
       }
+    },
+    {
+      "id": "live-sector-3b43c3f610071",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Transities op de arbeidsmarkt - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0VBRHY5dldLWnRTN3dfVXhaeFNXMnYxNUJZMk56YjJ4aDFnWHpXMEZuQnBfQjJXSVl1b18wU09RV3I3ajRIU2VqLUIwNzM1OW9nV05zdlMxcUs0ZFBnVlhjVEtQMWhzMHloQjh3aXNGUXFhenRIYWx3dzh0eUIzZzhvdTdaQlIzd0tvLTJFamRxb1FUeEE?oc=5",
+      "topic": "Transities op de arbeidsmarkt - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-20T12:09:28Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/transities-op-de-arbeidsmarkt",
+      "ai_analysis": {
+        "samenvatting": "Statbel meldt dat 40,5% van de werklozen in T3 2025 een jaar later werk had; 32,4% bleef werkloos. De cijfers komen uit de Enquête naar de Arbeidskrachten en zijn steekproeframingen.",
+        "betekenis": "De doorstroom naar werk neemt volgens Statbel al enkele kwartalen toe, maar geldt voor de Belgische arbeidsmarkt als geheel. Het artikel toont niet aan welk aandeel naar productie- of logistieke jobs gaat.",
+        "marketingactie": "Maak een socialmediapost die de doorstroom van 40,5% vermeldt als algemene arbeidsmarkttrend en werkzoekenden uitnodigt om Go4Jobs te contacteren voor passende vacatures.",
+        "kanttekening": "Controleer de publicatiedatum en de genoemde referentieperiode T3 2025–T3 2026; de cijfers zijn steekproeframingen, geen exacte tellingen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 54,
+        "motivatie": "De doorstroom naar werk is relevant voor werkzoekenden en levert een concreet cijfer op. De cijfers gelden wel voor de hele Belgische arbeidsmarkt, niet specifiek voor productie of",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een korte Facebook- of Instagram-post kan het algemene cijfer toegankelijk delen en werkzoekenden uitnodigen passende vacatures te bekijken."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1249,9 +1249,10 @@
     "live-concurrent-fcfbb5300fb70": "2026-12-17T12:58:21Z",
     "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z",
     "live-media-19556c13952c8d75": "2026-12-17T18:38:24Z",
-    "live-concurrent-56af10a1f0cc3": "2026-12-18T12:40:24Z"
+    "live-concurrent-56af10a1f0cc3": "2026-12-18T12:40:24Z",
+    "live-sector-3b43c3f610071": "2026-12-20T12:09:28Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
