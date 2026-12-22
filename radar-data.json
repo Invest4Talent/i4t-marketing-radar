@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:50:34Z",
+  "updated_at": "2026-12-22T13:56:42Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -103,74 +103,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-e09bcb249548c",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "16/11/2026",
-      "sort": 20261116,
-      "source": "VDAB",
-      "title": "Gentse bartenderopleiding trekt heel wat kandidaten",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUV9RSUVmdGdoMkJNSjk4Y0dRWUJ3ampLbzZocWx4YnZmRDN4Z2Rxc1REamRjUWp5RlZpZEU5U05jaURMUEJPLW1lWndJWFFRZnZzYU0zQ3dUeks5bloyTjNCczBtaDBLWlJPam9xV0g4T2E1Qmo2dHppZUY2ZTVBUHotRlZzdjVlZTZ2YVpqb3VxcDBzUUJQaXJjaVZ3VzltcVJtNXZwTXdadFE?oc=5",
-      "topic": "Gentse bartenderopleiding trekt heel wat kandidaten",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-17T12:00:14Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/oost-vlaanderen/gentse-bartenderopleiding-trekt-heel-wat-kandidaten",
-      "ai_analysis": {
-        "samenvatting": "In Gent startten 10 werkzoekenden met een zesweekse bartenderopleiding, gevolgd door drie weken stage. VDAB meldt 475 vacatures voor horecapersoneel in Gent in de afgelopen 12 maanden.",
-        "betekenis": "Het artikel beschrijft een opleiding die vakkennis en praktijkervaring combineert voor een job in de horeca. Die sectorgerichte aanpak sluit niet rechtstreeks aan bij Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
-        "marketingactie": "Geen directe actie: de opleiding en de genoemde vacatures betreffen de horecasector, buiten Go4Jobs’ genoemde focus.",
-        "kanttekening": "Controleer de publicatiedatum en actualiteit van de 475 vacatures; de tekst vermeldt enkel ‘de afgelopen 12 maanden’."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 10,
-        "motivatie": "De opleiding en vacatures zijn gericht op horeca, buiten Go4Jobs’ focus. De informatie biedt weinig bruikbare aanknopingspunten voor eigen content; actualiteit van de vacaturecijfe",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Geen zinvolle invalshoek voor Go4Jobs’ kandidaten- of werkgeverskanalen: het onderwerp draait om horeca."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-12bacf779ab70",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "17/11/2026",
-      "sort": 20261117,
-      "source": "VDAB",
-      "title": "Acht enthousiaste werkzoekenden kiezen voor het bartenderberoep in Antwerpen",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZENRTUp2MkJRbHdHR2w4NlBHUDFSRWROVXJqOWstUTVRaXZYX21tanVDNUlSWEs5ZkRva0plNkZSeWhLd0pacm9JVmlxM2JHQVV1Y19WYnYyVEc4d01HLVpnSEtmdXdjbDZKR29VRmxGa1V6SGpaaWhhYkwyQ3dOLUxNc1lPVlFxSTdvcGx4MFJkQlBnVnBwejRSVGVWMmxrdDI5aVpabDZpaXBnNERRbk4zTQ?oc=5",
-      "topic": "Acht enthousiaste werkzoekenden kiezen voor het bartenderberoep in Antwerpen",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-18T15:40:54Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/antwerpen/acht-enthousiaste-werkzoekenden-kiezen-voor-het-bartenderberoep",
-      "ai_analysis": {
-        "samenvatting": "Acht werkzoekenden volgden in Antwerpen een zesweekse bartenderopleiding van Learning for Life. Ze starten nu met een stage van drie weken in een horecazaak.",
-        "betekenis": "De opleiding is dit jaar voor de achtste keer georganiseerd door Diageo, Horeca Forma, stad Antwerpen en VDAB. Het artikel gaat over horeca, niet over productie, logistiek of lokale kmo’s.",
-        "marketingactie": "Geen directe actie: het artikel biedt geen concrete aanknopingspunten voor Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
-        "kanttekening": "Het artikel vermeldt geen resultaten over hoeveel cursisten na de stage werk vinden."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 5,
-        "motivatie": "De opleiding en stage zijn concreet, maar het onderwerp gaat uitsluitend over horeca, buiten de Go4Jobs-focus. Er zijn geen resultaten over werk na de stage en geen sterke eigen in",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Geen zinvolle contentkans voor Go4Jobs’ focus op productie, logistiek en lokale kmo’s."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-ac94cb1413f35",
       "category": "sector",
@@ -534,50 +466,6 @@
         "platformreden": "De beursdatum en eventuele nieuwe edities zijn onzeker; publicatie kan kandidaten misleiden."
       },
       "content_score_version": 2
-    },
-    {
-      "id": "live-sector-17eb36a8afc0b",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "18/11/2026",
-      "sort": 20261118,
-      "source": "Statbel",
-      "title": "Productie in de bouwnijverheid - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkxiMVNTSHY5TDJsa2R2NmhCWVFyaWVvdDhGTVlEam1obVExSlZpTDJKT2txUWdjU0dLaVlOUWMxUk9ZbzVTNlV1bFYzOXZmcGZ6ckpDdEQ5MS0yblZSWkFXdGRIZkMxa1VlZndwUzRJSmxWVmpra1lXN3Z2V193Ujg2b0V5TFNkUjMzNFlzeWhEYXBDckxQNmp3?oc=5",
-      "topic": "Productie in de bouwnijverheid - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-02T02:19:56Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-bouwnijverheid",
-      "ai_analysis": {
-        "samenvatting": "De seizoensgezuiverde productie-index in de bouwnijverheid daalde in september 2026 met 0,6% tegenover augustus. De werkdaggezuiverde index steeg met 0,5% tegenover september 2025; de septemberresultaten zijn voorlopig.",
-        "betekenis": "De index volgt de economische activiteit op basis van het volume gewerkte uren. De cijfers tonen geen rechtstreeks bewijs over de vraag naar uitzendkrachten.",
-        "marketingactie": "Geen directe actie: het artikel geeft geen concrete aanwijzing over de vraag naar uitzendkrachten in sectoren waarop Go4Jobs focust.",
-        "kanttekening": "De septemberresultaten zijn voorlopig en kunnen nog worden herzien."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 27,
-        "motivatie": "De cijfers over de bouw kunnen lokaal relevant zijn, maar zeggen niets rechtstreeks over de vraag naar uitzendkrachten. De resultaten zijn bovendien voorlopig en bieden weinig onde",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Zonder concrete link met uitzendarbeid of een bruikbare tip voor kandidaten of werkgevers levert dit geen zinvolle eigen Go4Jobs-content op."
-      },
-      "content_score_version": 2,
-      "combined_score": 33,
-      "market_interest": {
-        "theme": "productiejobs",
-        "score": 52,
-        "avg_monthly_searches": 880,
-        "keyword": "productiemedewerker",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 48
-      }
     },
     {
       "id": "live-sector-60e5bface6bd4",
@@ -1164,6 +1052,108 @@
         "platformreden": "Een korte Facebook- of Instagram-post kan het algemene cijfer toegankelijk delen en werkzoekenden uitnodigen passende vacatures te bekijken."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-9c9aa4069a4b1",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Werkgelegenheid en werkloosheid - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmFZZE5id1BBQ2N0OXFCZ0Q0R0RFVGFQSnZPdHQxbndQRnFlOURHeV83QWNyRGdvUDBPWWV4Q3duNS1EQVloUE40N3VnUEVxTVhfN1p6WWJVYVMtWTRnUmlGUHRYT2ZSdl9EU0FDWnZBMWRUMWYxcWdwZmFsOW5ta1FSQl81THhMSUw1b0g4RTdpcU9sclpORw?oc=5",
+      "topic": "Werkgelegenheid en werkloosheid - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-22T13:56:42Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/werkgelegenheid-en-werkloosheid",
+      "ai_analysis": {
+        "samenvatting": "In Vlaanderen steeg de werkloosheidsgraad van 4,0% naar 4,9% tussen het tweede en derde kwartaal van 2026. De jeugdwerkloosheid in België liep op tot 22,1%; Statbel waarschuwt voor seizoenseffecten en onzekerheidsmarges.",
+        "betekenis": "De cijfers wijzen op een groter potentieel van jonge werkzoekenden, maar bewijzen niet dat er meer kandidaten beschikbaar zijn voor Go4Jobs-vacatures. De Vlaamse stijging moet voorzichtig geïnterpreteerd worden.",
+        "marketingactie": "Maak een gerichte campagne voor 18- tot 24-jarige schoolverlaters in Vlaanderen, met een laagdrempelige uitnodiging om zich in te schrijven voor passende vacatures.",
+        "kanttekening": "Controleer vóór publicatie of de cijfers nog actueel zijn; het gaat om steekproefschattingen en één kwartaal kan seizoensinvloeden bevatten."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 82,
+        "motivatie": "Sterke aansluiting bij jonge Vlaamse werkzoekenden en een concrete campagne-invalshoek. De cijfers zijn bruikbaar, maar vragen nuance door seizoenseffecten en onzekerheidsmarges; a",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een visuele, laagdrempelige oproep op Facebook en Instagram past bij 18- tot 24-jarige schoolverlaters."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-778baed1a0325",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Demografie van de werkgevers in de profitsector - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHNkVnJGT1dNQ0F1RDlCRkNBcE5WY2tHdkVyb3M0NjdkYlFGaXVKMS1hbGYxRlBTd00wamZIQjhmOUt2cmZTRnc3c1FocGpIRHdnaWQwejZ6OU9hdlc4SFVuN2pzTVZlUWdPdlk1aUhaQXVSQkJaMUNlbzVTYjZoSnk0YTJ6TmJTNFdXajc2d2pFaTI5bzdGeHdZWGZ4VENucHAzS3FOSGd1eDhmSHNvZGJWRVdJLXNkYS1KNHd3?oc=5",
+      "topic": "Demografie van de werkgevers in de profitsector - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-22T13:56:42Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/ondernemingen/demografie-van-ondernemingen/demografie-van-de-werkgevers-de-profitsector",
+      "ai_analysis": {
+        "samenvatting": "In 2024 waren er 7.354 nieuwe werkgevers in de Belgische industrie en marktdiensten. Samen stelden zij 23.829 personen tewerk.",
+        "betekenis": "De cijfers tonen dat er in deze brede sector nieuwe werkgevers bijkomen die personeel aanwerven. Ze zeggen niet hoeveel daarvan actief zijn in productie, logistiek of de regio’s waar Go4Jobs werkt.",
+        "marketingactie": "Maak een LinkedIn-post met de cijfers van Statbel en nodig nieuwe werkgevers in industrie en marktdiensten uit om Go4Jobs te contacteren voor ondersteuning bij hun aanwervingen.",
+        "kanttekening": "Controleer vóór publicatie de sectorafbakening en dat werkgeversgeboortes verwijzen naar aanwervingen, niet noodzakelijk naar nieuw opgerichte ondernemingen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 58,
+        "motivatie": "De cijfers bieden een bruikbaar werkgeversinzicht, maar de brede sectorafbakening beperkt de relevantie voor Go4Jobs’ niches en regio’s.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De cijfers spreken werkgevers aan; LinkedIn past bij een marktinzicht, mits de sectorafbakening en betekenis van ‘nieuwe werkgevers’ worden gecontrole"
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-00cdbef4029cf",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "25/11/2026",
+      "sort": 20261125,
+      "source": "Statbel",
+      "title": "Werknemers - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
+      "topic": "Werknemers - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-19T15:45:48Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 daalde de werknemersindex in de industrie exclusief bouw met 1,4% tegenover een jaar eerder. De cijfers zijn voorlopig.",
+        "betekenis": "De index wijst op minder werknemers in de industrie dan in het derde kwartaal van 2025. Dit zegt op zichzelf niets over het aantal vacatures.",
+        "marketingactie": "Maak een LinkedIn-post voor industriële werkgevers met de voorlopige daling van 1,4% en nodig hen uit om hun personeelsnoden met Go4Jobs te bespreken.",
+        "kanttekening": "Controleer de definitieve cijfers en verduidelijk dat het om een index gaat, niet om een absoluut aantal werknemers."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "De voorlopige daling in de industrie is relevant voor industriële werkgevers en biedt een bruikbaar marktinzicht. De duidelijke kanttekening dat het om een index gaat, niet om een ",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een beknopt marktinzicht met nuance over de index is vooral relevant voor industriële werkgevers."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1250,9 +1240,11 @@
     "live-sector-9611db0f16eff": "2026-12-17T12:58:21Z",
     "live-media-19556c13952c8d75": "2026-12-17T18:38:24Z",
     "live-concurrent-56af10a1f0cc3": "2026-12-18T12:40:24Z",
-    "live-sector-3b43c3f610071": "2026-12-20T12:09:28Z"
+    "live-sector-3b43c3f610071": "2026-12-20T12:09:28Z",
+    "live-sector-9c9aa4069a4b1": "2026-12-22T13:56:42Z",
+    "live-sector-778baed1a0325": "2026-12-22T13:56:42Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
