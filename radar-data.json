@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T13:44:06Z",
+  "updated_at": "2026-12-23T19:42:17Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 3,
+  "sources_ok": 5,
   "baseline": {
     "items": [],
     "alerts": [
@@ -264,40 +264,6 @@
       }
     },
     {
-      "id": "live-sector-0097bdc3e7b60",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "20/11/2026",
-      "sort": 20261120,
-      "source": "VDAB",
-      "title": "Geslaagde jobbeurs brengt meer dan 400 werkzoekenden en 30 werkgevers samen",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUlTVUUtT1N5VjJ0UlVMV0tFMmFhVnFjdHZHZDlaWWdMeWozNXcwOXFhUTJHTlZydTNZcHNjRmlJWUNheTVEaG1wMVZNSVRrMTMtUzFHLUxSOHFpSzNRMElyMktTQXI4bHNvU1kzck83RDB6TTB1UW1XMjQ2NkpwdlZHQXBTR3ZnamthOW0yd1g4UTRzM0diODZNbjRzaEpTSmdNZmxNcDEyQlpyNWU0U0xxRQ?oc=5",
-      "topic": "Geslaagde jobbeurs brengt meer dan 400 werkzoekenden en 30 werkgevers samen",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-26T16:51:25Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/vlaams-brabant/geslaagde-jobbeurs-brengt-meer-dan-400-werkzoekenden-en-30",
-      "ai_analysis": {
-        "samenvatting": "De jobbeurs in Malderen bracht 431 bezoekers en meer dan 30 werkgevers samen. In logistiek en transport zochten onder meer Colruyt Group, Distrilog en NV Gebr. Hermans magazijniers, heftruckchauffeurs en vrachtwagenchauffeurs.",
-        "betekenis": "De directe gesprekken op de beurs koppelden werkzoekenden aan concrete logistieke vacatures. Dat biedt Go4Jobs een aanknopingspunt om lokale werkgevers met vraag naar magazijn- en transportprofielen te benaderen.",
-        "marketingactie": "Benader Colruyt Group, Distrilog en NV Gebr. Hermans met een concreet voorstel om kandidaten voor magazijn- en transportvacatures aan te leveren.",
-        "kanttekening": "Controleer de actualiteit van de vacatures en de artikeldata: de tekst noemt september 2026, maar vermeldt geen publicatiedatum of jaartal bij de beurs."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 66,
-        "motivatie": "Sterke lokale match met logistieke profielen en concrete werkgevers, maar de onduidelijke beursdatum maakt actualiteit onzeker. Een eigen invalshoek is mogelijk, al zijn actuele va",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De lokale vraag naar magazijn- en transportprofielen biedt een concrete insteek voor werkgevers en HR."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-sector-6ea5527f31117",
       "category": "sector",
       "kind": "Arbeidsmarkt",
@@ -362,40 +328,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele, lokale post kan de beurs en relevante functies rechtstreeks onder de aandacht brengen van kandidaten."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-38e30305a6920",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "25/11/2026",
-      "sort": 20261125,
-      "source": "Statbel",
-      "title": "Werknemers - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
-      "topic": "Werknemers - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
-      "ai_analysis": {
-        "samenvatting": "In het derde kwartaal van 2026 daalde de werknemersindex in de industrie exclusief bouw met 1,4% tegenover een jaar eerder. In de bouw steeg die met 0,9%; beide cijfers zijn voorlopig.",
-        "betekenis": "De cijfers tonen een uiteenlopende jaarbeweging in werknemersaantallen: daling in de industrie exclusief bouw en stijging in de bouw. Ze zeggen op zichzelf niets over het aantal vacatures.",
-        "marketingactie": "Maak een korte LinkedIn-post met de voorlopige daling van 1,4% in de industrie exclusief bouw en vermeld expliciet dat dit een werknemersindex is, geen vacaturecijfer.",
-        "kanttekening": "Controleer of de voorlopige cijfers intussen definitief zijn en behoud bij publicatie de afbakening industrie exclusief bouwnijverheid."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 66,
-        "motivatie": "De voorlopige cijfers geven een bruikbaar, concreet signaal over werkgelegenheid in industrie en bouw. Relevant voor productie, maar de index zegt niets over vacatures en de actual",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een korte marktinzichtenpost past bij LinkedIn; benadruk dat het om een voorlopige werknemersindex gaat, niet om vacatures."
       },
       "content_score_version": 2
     },
@@ -466,50 +398,6 @@
         "platformreden": "Een praktische checklist met Statbel-cijfers is relevant voor werkgevers en HR en biedt een concrete aanleiding voor gesprek."
       },
       "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-066c2fd71f900",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "24/11/2026",
-      "sort": 20261124,
-      "source": "Randstad",
-      "title": "heb ik als uitzendkracht recht op een eindejaarspremie?",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlBDUE1yQWQybG1aZzZNYWFQX3VobFdKNjdsa3NFM3FISm9Zbkh2dFdSM2ZZaUp2engyc3pBSk5zNWEwQVp6TEF4dEFvZVk0My1JVEo4VkFyUW1McG1OYnNmVzMtR3lqYjlQemdYbEVFZkpiRk15dEVXcVpDaldnTl9hZmRzT0xjT0tJVUxOSEx5aFlQZW5PZm5EcGJGX0k?oc=5",
-      "topic": "heb ik als uitzendkracht recht op een eindejaarspremie?",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-02T11:58:55Z",
-      "article_url": "https://www.randstad.be/carriere/carrieretips/heb-ik-als-uitzendkracht-recht-een-eindejaarspremie/",
-      "ai_analysis": {
-        "samenvatting": "Voor de eindejaarspremie in 2026 moeten uitzendkrachten in de periode 1 juli 2025 tot en met 30 juni 2026 minstens 65 dagen of 494 uren gewerkt hebben. De premie bedraagt 8,33% van het brutoloon uit die periode.",
-        "betekenis": "Uitzendkrachten kunnen hun prestaties toetsen aan die drempel en weten zo wanneer ze het Sociaal Fonds moeten contacteren als hun premiedocument begin december uitblijft.",
-        "marketingactie": "Plaats op Go4Jobs-kanalen een korte FAQ met de drempel van 65 dagen of 494 uren en de oproep om het Sociaal Fonds te contacteren als het document begin december ontbreekt.",
-        "kanttekening": "Controleer vóór publicatie of de voorwaarden en timing voor de premie van 2026 nog actueel zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 82,
-        "motivatie": "Praktische en sterk doelgroepgerichte informatie over een concrete premie voor uitzendkrachten. De drempel en vervolgstap lenen zich voor een eigen FAQ; controleer wel de voorwaard",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een korte, visuele FAQ bereikt kandidaten snel en maakt de drempel en vervolgstap makkelijk deelbaar."
-      },
-      "content_score_version": 2,
-      "combined_score": 78,
-      "market_interest": {
-        "theme": "interim-jobs",
-        "score": 65,
-        "avg_monthly_searches": 2400,
-        "keyword": "interim jobs",
-        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
-        "basis": "90% Keyword Planner / 10% Search Console",
-        "market_score": 61
-      }
     },
     {
       "id": "live-sector-68d696720a168",
@@ -1154,6 +1042,109 @@
         "platformreden": "Een korte checklist over vast aanwerven, flexibel inhuren of opleiden sluit aan bij werkgevers en HR."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-media-b6a1d4a4a947c271",
+      "category": "media",
+      "kind": "Algemene media",
+      "date": "23/12/2026",
+      "sort": 20261223,
+      "source": "Made in",
+      "title": "Veel ontslagen én veel aanwervingen: AI ontregelt Limburgse arbeidsmarkt",
+      "summary": "Publiek leesbaar nieuwsartikel, automatisch geselecteerd op sectorrelevantie.",
+      "impact": "AI-interpretatie volgt na analyse van de oorspronkelijke brontekst.",
+      "url": "https://www.made-in.be/limburg/veel-ontslagen-en-veel-aanwervingen-ai-ontregelt-limburgse-arbeidsmarkt/",
+      "article_url": "https://www.made-in.be/limburg/veel-ontslagen-en-veel-aanwervingen-ai-ontregelt-limburgse-arbeidsmarkt/",
+      "topic": "Veel ontslagen én veel aanwervingen: AI ontregelt Limburgse arbeidsmarkt",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Publiek leesbaar artikel · inhoud nog redactioneel controleren",
+      "public_text_verified": true,
+      "first_seen": "2026-12-23T19:42:17Z",
+      "ai_analysis": {
+        "samenvatting": "Meer dan de helft van de bevraagde Belgische kmo’s wil binnen zes maanden aanwerven, terwijl 22% ontslagen verwacht. Ruim vier op de tien verwacht door AI andere vaardigheden nodig te hebben.",
+        "betekenis": "De barometer wijst op verschuivende vaardigheden, niet enkel op minder werk. Voor Go4Jobs is vooral relevant dat werkgevers volgens het artikel ook intern kunnen bijscholen en bij nieuwe aanwervingen leervermogen meewegen.",
+        "marketingactie": "Maak een korte LinkedIn-post voor Limburgse kmo’s met de vraag welke vaardigheden AI bij hen verandert, en verwijs naar de barometer en het advies om eerst aanwezige kennis in kaart te brengen.",
+        "kanttekening": "Controleer de volledige barometer en of de bevindingen gelden voor de productie- en logistieke kmo’s waarop Go4Jobs zich richt."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 71,
+        "motivatie": "Relevant voor Limburgse kmo’s en werkgevers: de cijfers tonen tegelijk aanwervingsplannen en verwachte ontslagen, met veranderende vaardigheden door AI. Een concrete invalshoek is ",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De vraag over veranderende vaardigheden en bijscholing past bij een werkgeversgesprek met Limburgse kmo’s."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-c1850b7366868",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Transities op de arbeidsmarkt - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0VBRHY5dldLWnRTN3dfVXhaeFNXMnYxNUJZMk56YjJ4aDFnWHpXMEZuQnBfQjJXSVl1b18wU09RV3I3ajRIU2VqLUIwNzM1OW9nV05zdlMxcUs0ZFBnVlhjVEtQMWhzMHloQjh3aXNGUXFhenRIYWx3dzh0eUIzZzhvdTdaQlIzd0tvLTJFamRxb1FUeEE?oc=5",
+      "topic": "Transities op de arbeidsmarkt - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-23T19:42:17Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/transities-op-de-arbeidsmarkt",
+      "ai_analysis": {
+        "samenvatting": "Statbel meldt dat 40,5% van de werklozen in T3 2025 een jaar later aan het werk was. Bij laaggeschoolden bleef of daalde dat aandeel tegenover het jaar voordien.",
+        "betekenis": "De doorstroom naar werk biedt een concreet aanknopingspunt om werkzoekenden te bereiken. De cijfers geven geen aparte informatie over productie, logistiek of Go4Jobs-klanten.",
+        "marketingactie": "Plaats een korte socialmediapost met de Statbel-uitkomst van 40,5% en nodig werkzoekenden uit contact op te nemen met een lokaal Go4Jobs-kantoor om vacatures te bespreken.",
+        "kanttekening": "Controleer de publicatie- en referentiedata: de tekst vergelijkt T3 2025 met T3 2026. Statbel benadrukt dat het steekproefschattingen zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 55,
+        "motivatie": "De doorstroom naar werk is relevant voor werkzoekenden en biedt een concrete sociale invalshoek. De cijfers zijn niet uitgesplitst naar productie of logistiek, en de verwijzing naa",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een geverifieerde, korte Statbel-uitkomst met lokale uitnodiging past bij kandidaten op Facebook en Instagram."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-25b556280b5f1",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Meer werklozen aan het werk - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6cWo4TDVOR1dpSmpxWGMwR3RTVnVXZDJWTG4zUUxFSUJ5UGRZZFlHNS1TaW4yTzFiRUwwVDE5VldUMDdSUFRZRWJwTzN5bmNjZVZfc1NybGM5Rjd5YnowYS1EczVDMVNiZmE4b2FlYTc?oc=5",
+      "topic": "Meer werklozen aan het werk - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-23T19:42:17Z",
+      "article_url": "https://statbel.fgov.be/nl/nieuws/meer-werklozen-aan-het-werk-0",
+      "ai_analysis": {
+        "samenvatting": "Van de werklozen in T3 2025 had 40,5% een jaar later werk; 32,4% bleef werkloos. Bij vrouwen en laaggeschoolden bleef de doorstroom naar werk stabiel of onder het cijfer van het jaar voordien.",
+        "betekenis": "De algemene stijging vertaalt zich dus niet in betere doorstroom voor vrouwen en laaggeschoolden. Dat is een concreet aandachtspunt bij inclusieve instroom.",
+        "marketingactie": "Voer een korte audit uit van vacatures bij lokale werkgevers op onnodige diploma- en ervaringseisen, met bijzondere aandacht voor kansen voor laaggeschoolde kandidaten.",
+        "kanttekening": "Controleer regionale en gedetailleerde subgroepcijfers en bespreek met werkgevers of de gevonden eisen echt noodzakelijk zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 84,
+        "motivatie": "De cijfers tonen een concrete kloof voor vrouwen en laaggeschoolden en bieden een bruikbare insteek over inclusieve instroom bij lokale werkgevers.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "LinkedIn past bij de werkgeversinsteek: bespreek diploma- en ervaringseisen met lokale kmo’s en HR-professionals."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1243,9 +1234,12 @@
     "live-sector-3b43c3f610071": "2026-12-20T12:09:28Z",
     "live-sector-9c9aa4069a4b1": "2026-12-22T13:56:42Z",
     "live-sector-778baed1a0325": "2026-12-22T13:56:42Z",
-    "live-concurrent-8453705fd1de3": "2026-12-23T13:44:06Z"
+    "live-concurrent-8453705fd1de3": "2026-12-23T13:44:06Z",
+    "live-media-b6a1d4a4a947c271": "2026-12-23T19:42:17Z",
+    "live-sector-c1850b7366868": "2026-12-23T19:42:17Z",
+    "live-sector-25b556280b5f1": "2026-12-23T19:42:17Z"
   },
-  "new_count": 1,
+  "new_count": 3,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
