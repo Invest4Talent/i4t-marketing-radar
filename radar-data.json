@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T20:00:35Z",
+  "updated_at": "2026-12-23T13:44:06Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 4,
+  "sources_ok": 3,
   "baseline": {
     "items": [],
     "alerts": [
@@ -103,40 +103,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-ac94cb1413f35",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "18/11/2026",
-      "sort": 20261118,
-      "source": "VDAB",
-      "title": "30 werkgevers zoeken nieuw talent op jobbeurs in Londerzeel, Meise en Kapelle-op-den-Bos",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0dfZDlDa2I2VUtjcHdQQ3AtU2t4VDJqR1kzbTBtaGxSZ05nZERqd1l1R0pzemxIS2ZBaWNtQWlpenZZalVDSWNBeEpoU193TExCa0xteUZFSjdRM2NRNWtIYXFHMmluejc4eGVQMW5QY0h2ZmtiNTJWMkpyZ0x3YXhjVWI5dXlra3ZRa1h4MHE3RHJOVk15MlY5VmtmcG9HOEVPRHpVSTVWNTl4MmVzU3NvTEo0QlBD?oc=5",
-      "topic": "30 werkgevers zoeken nieuw talent op jobbeurs in Londerzeel, Meise en Kapelle-op-den-Bos",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "ai_status": "geanalyseerd",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/vlaams-brabant/30-werkgevers-zoeken-nieuw-talent-op-jobbeurs-londerzeel-meise",
-      "ai_analysis": {
-        "samenvatting": "VDAB en drie lokale besturen organiseren op 19 november 2026 een gratis jobbeurs in Malderen. Dertig werkgevers bieden vacatures aan, onder meer in logistiek en transport.",
-        "betekenis": "Colruyt Group, Distrilog en NV Gebr. Hermans zoeken onder meer magazijniers en heftruckchauffeurs. Dat maakt de beurs concreet relevant voor werkzoekenden die Go4Jobs voor logistieke functies wil bereiken.",
-        "marketingactie": "Deel de beursgegevens via Go4Jobs’ lokale kanalen en wijs werkzoekenden op de logistieke werkgevers en functies die volgens het artikel aanwezig zijn.",
-        "kanttekening": "Controleer bij VDAB of datum, deelname van de genoemde werkgevers en vacatures nog actueel zijn vóór publicatie."
-      },
-      "ai_version": 2,
-      "content_score": {
-        "score": 82,
-        "motivatie": "Sterk lokaal aanbod voor Vlaamse kandidaten: datum, locatie, werkgevers en logistieke functies geven concrete informatie. De beurs is relevant voor Go4Jobs’ doelgroep; controleer v",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een visuele, lokale Facebook- of Instagram-post kan werkzoekenden snel informeren over de beurs en aanwezige logistieke functies."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-media-0d9c5aeaa82595ec",
       "category": "media",
@@ -1154,6 +1120,40 @@
         "platformreden": "Een beknopt marktinzicht met nuance over de index is vooral relevant voor industriële werkgevers."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-8453705fd1de3",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "22/12/2026",
+      "sort": 20261222,
+      "source": "Randstad",
+      "title": "de toekomst van werk in 2027: hoe AI organisaties en carrières hertekent.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkNPN2hOWlEtUFBYVE94aWdYNVV4czBMeXVSTlZkVTR5T0RMVmdpb0NsU3dQWGtSVUNabVh4NlpXUTRqbEczb0wwQU14bDF4cjJZeC13WDlXaDllaEJYUndHNWFld0dSYzRYU0NoUWU5QkFwQVZxMFd5YlJDOHl0Vm10akpxbGJIbFVNcGlJcENJR1pYUFZhQ2RFOGdQTEZP?oc=5",
+      "topic": "de toekomst van werk in 2027: hoe AI organisaties en carrières hertekent.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-23T13:44:06Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/toekomst-werk-2027-hoe-ai-organisaties-carrieres-hertekent/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel verwacht dat AI in 2027 werkmodellen en personeelsplanning verandert. Volgens de tekst kiest 63% van de werkgevers eerst voor flexibele krachten om tekorten aan AI-vaardigheden op te vangen.",
+        "betekenis": "De nadruk op flexibel talent kan relevant zijn voor Go4Jobs’ dienstverlening, maar het artikel koppelt die vraag specifiek aan AI-vaardigheden. Het zegt niet of dit ook geldt voor productie, logistiek of Vlaamse kmo’s.",
+        "marketingactie": "Maak een korte checklist voor kmo-klanten om per veranderende taak te bepalen of ze talent vast aanwerven, flexibel inhuren of intern opleiden.",
+        "kanttekening": "Controleer de herkomst en context van de 63%-claim en toets bij Vlaamse productie- en logistieke klanten of zij met tekorten aan AI-vaardigheden kampen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 49,
+        "motivatie": "De link met flexibel talent biedt een bruikbare werkgeversinvalshoek, maar de claim gaat specifiek over AI-vaardigheden en is niet onderbouwd voor Vlaamse productie, logistiek of k",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte checklist over vast aanwerven, flexibel inhuren of opleiden sluit aan bij werkgevers en HR."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1242,9 +1242,10 @@
     "live-concurrent-56af10a1f0cc3": "2026-12-18T12:40:24Z",
     "live-sector-3b43c3f610071": "2026-12-20T12:09:28Z",
     "live-sector-9c9aa4069a4b1": "2026-12-22T13:56:42Z",
-    "live-sector-778baed1a0325": "2026-12-22T13:56:42Z"
+    "live-sector-778baed1a0325": "2026-12-22T13:56:42Z",
+    "live-concurrent-8453705fd1de3": "2026-12-23T13:44:06Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
