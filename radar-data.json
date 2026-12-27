@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:11:15Z",
+  "updated_at": "2026-12-27T18:35:49Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -972,40 +972,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De cijfers spreken werkgevers aan; LinkedIn past bij een marktinzicht, mits de sectorafbakening en betekenis van ‘nieuwe werkgevers’ worden gecontrole"
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-00cdbef4029cf",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "25/11/2026",
-      "sort": 20261125,
-      "source": "Statbel",
-      "title": "Werknemers - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
-      "topic": "Werknemers - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T15:45:48Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
-      "ai_analysis": {
-        "samenvatting": "In het derde kwartaal van 2026 daalde de werknemersindex in de industrie exclusief bouw met 1,4% tegenover een jaar eerder. De cijfers zijn voorlopig.",
-        "betekenis": "De index wijst op minder werknemers in de industrie dan in het derde kwartaal van 2025. Dit zegt op zichzelf niets over het aantal vacatures.",
-        "marketingactie": "Maak een LinkedIn-post voor industriële werkgevers met de voorlopige daling van 1,4% en nodig hen uit om hun personeelsnoden met Go4Jobs te bespreken.",
-        "kanttekening": "Controleer de definitieve cijfers en verduidelijk dat het om een index gaat, niet om een absoluut aantal werknemers."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 68,
-        "motivatie": "De voorlopige daling in de industrie is relevant voor industriële werkgevers en biedt een bruikbaar marktinzicht. De duidelijke kanttekening dat het om een index gaat, niet om een ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een beknopt marktinzicht met nuance over de index is vooral relevant voor industriële werkgevers."
       },
       "content_score_version": 2
     },
