@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:21:19Z",
+  "updated_at": "2026-12-27T13:11:15Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -1143,6 +1143,40 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "LinkedIn past bij de werkgeversinsteek: bespreek diploma- en ervaringseisen met lokale kmo’s en HR-professionals."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-328b2f1568a1d",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "23/12/2026",
+      "sort": 20261223,
+      "source": "Statbel",
+      "title": "Loonmassa - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
+      "topic": "Loonmassa - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-19T15:45:48Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgecorrigeerde loonmassa-index in de industrie bedroeg 122,8 in het derde kwartaal van 2026. Dat is 1,6% hoger dan in hetzelfde kwartaal van 2025; de cijfers zijn voorlopig.",
+        "betekenis": "De index meet de totale vergoeding aan personen op de loonlijst, niet het loon per werknemer. De stijging zegt dus niet op zichzelf dat individuele lonen met 1,6% toenamen.",
+        "marketingactie": "Maak een LinkedIn-post voor productiebedrijven met de stijging van 1,6% in de industriële loonmassa-index, en vermeld duidelijk dat dit geen stijging per werknemer weergeeft en dat de cijfers voorlopig zijn.",
+        "kanttekening": "Controleer of Statbel de voorlopige cijfers intussen heeft herzien en bevestig de juiste interpretatie en periode vóór publicatie."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 62,
+        "motivatie": "Relevant voor productiebedrijven als beperkt marktinzicht: de loonmassa-index steeg 1,6%, maar meet totale vergoedingen, niet loonstijging per werknemer. De cijfers zijn voorlopig;",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een genuanceerde marktobservatie met werkgeversrelevantie past op LinkedIn, mits de voorlopige cijfers en interpretatie vooraf worden gecontroleerd."
       },
       "content_score_version": 2
     }
