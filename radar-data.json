@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:58:20Z",
+  "updated_at": "2026-12-29T20:57:37Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -1143,32 +1143,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "Een genuanceerde industriële marktindicator past bij LinkedIn; de caveat voorkomt dat werkgevers de daling verwarren met uitzendvraag."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-e67a37b5c6161",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "11/12/2026",
-      "sort": 20261211,
-      "source": "Randstad",
-      "title": "waarom werken bij alcon in Puurs?",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5cUMzN3llMXFuWWIybFlfeTc5ZGNtRF9WVzNjRExNTlVKeFFqVzB6Z3lObVNLeGFtTTFMSnV3ak5DNjlqaDNxejFWc1VhWU5vS1cwM2cxbFRvTEdD?oc=5",
-      "topic": "waarom werken bij alcon in Puurs?",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-15T01:33:39Z",
-      "ai_status": "originele bronlink niet gevonden",
-      "content_score": {
-        "score": 30,
-        "motivatie": "Voorlopige score: Alcon in Puurs is mogelijk relevant voor lokale kandidaten, maar de kop alleen bevat geen concrete informatie of onderscheidende invalshoek.",
-        "basis": "alleen kop",
-        "platform": "meta",
-        "platformreden": "De kop is kandidaatgericht en lokaal; Meta past daarbij, maar controleer eerst welke voordelen feitelijk onderbouwd zijn."
       },
       "content_score_version": 2
     }
