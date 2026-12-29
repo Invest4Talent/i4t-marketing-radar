@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:30:35Z",
+  "updated_at": "2026-12-29T14:58:20Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -262,40 +262,6 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 100
       }
-    },
-    {
-      "id": "live-sector-6ea5527f31117",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "25/11/2026",
-      "sort": 20261125,
-      "source": "VDAB",
-      "title": "Meer dan 500 bezoekers op eerste jobbeurs Arendonk-Ravels",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmRSUjVmaXpjMlhzM2tTLXZmeVp6aldQWGRoNndyWWE1d1AtV3JwZVJmXy1QZG81Nm5TellQQjJKM1o2TDJlWmg2Nk9xT2xYWmhnNFh5YWNhTTZXX2pTbjNqUEZhcFpXRzczUDN1Y1pBOXRkQ3NObVhHdGNSRzNKdlhiOFF6U1FvalR4el93eHoyNmlFUzFPdXdGMFNhaHJzV1U2UzMyWDVfWU0?oc=5",
-      "topic": "Meer dan 500 bezoekers op eerste jobbeurs Arendonk-Ravels",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-28T15:29:11Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/antwerpen/meer-dan-500-bezoekers-op-eerste-jobbeurs-arendonk-ravels",
-      "ai_analysis": {
-        "samenvatting": "De eerste jobbeurs Arendonk-Ravels bracht 520 bezoekers en 47 lokale bedrijven samen. VDAB registreerde in de Noorderkempen in de voorbije 12 maanden 2.356 rechtstreekse vacatures, zonder uitzendopdrachten.",
-        "betekenis": "De beurs toont dat persoonlijk contact lokaal talent en werkgevers samenbrengt. De vacaturecijfers sluiten uitzendopdrachten uit en zeggen dus niet hoeveel uitzendvacatures er zijn.",
-        "marketingactie": "Vraag de organisatoren of er een volgende editie komt en of Go4Jobs er vacatures kan voorstellen aan bezoekers.",
-        "kanttekening": "Controleer of en wanneer een volgende beurs gepland is en welke deelnameformules voor werkgevers beschikbaar zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 74,
-        "motivatie": "Sterke lokale match: 520 bezoekers en 47 bedrijven geven concrete aanknopingspunten voor kandidaten en werkgevers. De cijfers sluiten uitzendopdrachten uit; een volgende editie of ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De lokale werkgevers- en arbeidsmarktinzichten passen bij LinkedIn; check eerst of er een volgende editie of deelnamekans is."
-      },
-      "content_score_version": 2
     },
     {
       "id": "live-sector-a7d555b7d1169",
@@ -1143,6 +1109,66 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "Een genuanceerde marktobservatie met werkgeversrelevantie past op LinkedIn, mits de voorlopige cijfers en interpretatie vooraf worden gecontroleerd."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-72735466c6d3b",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "23/12/2026",
+      "sort": 20261223,
+      "source": "Statbel",
+      "title": "Gewerkte uren - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekFOODZHTFZZckZucnhRSTdUWmNwcTJYQklmeVdiRExLRWwweHUtdUdyXzZ2MncxTUJyNU9Tb1VlV19haFpaQzFRWTg2ZTVwTXlMZzlrYnZYR1FyOEVtWTZhUXI2MUpDM1ZwTXZ0cTAzRHBuZXh6MGNCRGpRTnd2SA?oc=5",
+      "topic": "Gewerkte uren - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-21T14:40:45Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/gewerkte-uren",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 daalde de seizoensgezuiverde index van betaalde uren in de industrie met 1,1% tegenover een jaar eerder. De cijfers zijn voorlopig.",
+        "betekenis": "De daling betreft betaalde uren in de industrie, niet alleen effectief gewerkte uren: ook vergoede niet-gepresteerde uren tellen mee. Ze is dus geen rechtstreekse maat voor de vraag naar uitzendkrachten.",
+        "marketingactie": "Maak een korte LinkedIn-post over de voorlopige daling van 1,1% en verduidelijk dat de index ook vergoede uren omvat.",
+        "kanttekening": "Controleer de definitieve cijfers en bevestig dat de gebruikte omschrijving van betaalde uren overeenstemt met de Statbel-definitie."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 66,
+        "motivatie": "De industriële urenindex is relevant voor productie en werkgevers. De daling van 1,1% biedt een concreet aanknopingspunt, met belangrijke nuance: het gaat om betaalde uren, inclusi",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een genuanceerde industriële marktindicator past bij LinkedIn; de caveat voorkomt dat werkgevers de daling verwarren met uitzendvraag."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-e67a37b5c6161",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "11/12/2026",
+      "sort": 20261211,
+      "source": "Randstad",
+      "title": "waarom werken bij alcon in Puurs?",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5cUMzN3llMXFuWWIybFlfeTc5ZGNtRF9WVzNjRExNTlVKeFFqVzB6Z3lObVNLeGFtTTFMSnV3ak5DNjlqaDNxejFWc1VhWU5vS1cwM2cxbFRvTEdD?oc=5",
+      "topic": "waarom werken bij alcon in Puurs?",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-15T01:33:39Z",
+      "ai_status": "originele bronlink niet gevonden",
+      "content_score": {
+        "score": 30,
+        "motivatie": "Voorlopige score: Alcon in Puurs is mogelijk relevant voor lokale kandidaten, maar de kop alleen bevat geen concrete informatie of onderscheidende invalshoek.",
+        "basis": "alleen kop",
+        "platform": "meta",
+        "platformreden": "De kop is kandidaatgericht en lokaal; Meta past daarbij, maar controleer eerst welke voordelen feitelijk onderbouwd zijn."
       },
       "content_score_version": 2
     }
