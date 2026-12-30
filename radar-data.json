@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T14:16:12Z",
+  "updated_at": "2026-12-30T20:26:14Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 1,
+  "sources_ok": 3,
   "baseline": {
     "items": [],
     "alerts": [
@@ -294,40 +294,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele, lokale post kan de beurs en relevante functies rechtstreeks onder de aandacht brengen van kandidaten."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-1f7292d9f4920",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "30/11/2026",
-      "sort": 20261130,
-      "source": "Randstad",
-      "title": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGNXNG8waUlaRW9tTHhteHFKUzF5ckpscTUyN2hNVFJBZXVqS3Znb1QySDNUVkVvVXkyblFkZUlyTi15b2hpMlQ5YndRQ0J1Z01HS1RhSXZCNUJvaVl4NndRQlNXajhBeE53N3RFYThfZlV5RVZTVl9QczN5UVNrWEFMLVBBelZkQnlqdDdmZ3VIdmNiVlpyYzRNdm4tZmNPLXMxRHdqMFNjc0lTVXNkVmh3UlVFR0FL?oc=5",
-      "topic": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-02T02:19:56Z",
-      "article_url": "https://www.randstad.be/over-ons/nieuws/jobbeurs-gent-wil-medewerkers-plasman-benteler-brose-nieuwe-jobkansen-bieden/",
-      "ai_analysis": {
-        "samenvatting": "VDAB en partners organiseren op 5 december in Wondelgem een jobbeurs voor getroffen medewerkers van Plasman, Benteler en Brose. Dertig werkgevers bieden gesprekken, vacatures en informatie over opleiding; ook ex-medewerkers van SNOP zijn welkom.",
-        "betekenis": "De beurs richt zich onder meer op productiearbeiders en logistieke medewerkers, en vermeldt vacatures voor operatoren en technische functies. Dat sluit aan bij profielen waarvoor Go4Jobs kandidaten kan bemiddelen.",
-        "marketingactie": "Neem contact op met VDAB via de in het artikel genoemde contactpersoon en pols naar deelname aan toekomstige gelijkaardige jobbeurzen met vacatures voor operatoren en logistieke medewerkers.",
-        "kanttekening": "Het artikel vermeldt geen jaartal bij 5 december. Controleer of de beurs nog moet plaatsvinden en of er toekomstige edities zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 48,
-        "motivatie": "Sterke lokale aansluiting bij productie- en logistieke profielen en concrete werkgevers, maar het jaartal ontbreekt. Zonder bevestiging van de datum of een nieuwe editie is eigen c",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "De beursdatum en eventuele nieuwe edities zijn onzeker; publicatie kan kandidaten misleiden."
       },
       "content_score_version": 2
     },
@@ -1284,7 +1250,7 @@
     "live-sector-25b556280b5f1": "2026-12-23T19:42:17Z",
     "live-sector-7050d578ee5de": "2026-12-30T14:16:12Z"
   },
-  "new_count": 1,
+  "new_count": 0,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
