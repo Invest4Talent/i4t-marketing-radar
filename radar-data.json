@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T20:57:37Z",
+  "updated_at": "2026-12-30T14:16:12Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 4,
+  "sources_ok": 1,
   "baseline": {
     "items": [],
     "alerts": [
@@ -1145,6 +1145,50 @@
         "platformreden": "Een genuanceerde industriële marktindicator past bij LinkedIn; de caveat voorkomt dat werkgevers de daling verwarren met uitzendvraag."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-7050d578ee5de",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "14/12/2026",
+      "sort": 20261214,
+      "source": "Statbel",
+      "title": "Productie in de industrie - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlRaYmJha2N1amRKU3FJU1ptY2czYk5rVTM1RFl3Q2NVbXRLT3QxWGFSd1F4bWkxMWJISjEzQ2s5LU5ka2NCak1KdGNQMFRkSHZGdFJfRWlPMkRscnZwZTM5NUdkUTREZ0ZTZmhGRWdRMVQxTkFSQ3VtYm5NNXdpT3RoTkJDLUhWcmYtd1ktb19hUVk?oc=5",
+      "topic": "Productie in de industrie - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-30T14:16:12Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-industrie",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgezuiverde industriële productie-index daalde in oktober 2026 met 9,5% tegenover september. De werkdaggezuiverde index lag 6,8% lager dan in oktober 2025; oktoberresultaten zijn voorlopig.",
+        "betekenis": "De cijfers wijzen op een terugval in het productievolume, maar zeggen niet rechtstreeks iets over personeelsvraag. De maand-op-maandvergelijking is seizoensgezuiverd; de jaarvergelijking werkdaggezuiverd.",
+        "marketingactie": "Stuur industriële klanten een korte update met de twee indexdalingen en vraag of hun productieplanning aanleiding geeft om de personeelsbehoefte te bespreken.",
+        "kanttekening": "Controleer de definitieve oktoberresultaten bij Statbel en behoud het onderscheid tussen beide indexvergelijkingen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 61,
+        "motivatie": "De productiedaling is relevant voor industriële werkgevers, maar zegt niet rechtstreeks iets over personeelsvraag. Bruikbaar als aanleiding voor een voorzichtige klantupdate.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte update voor industriële klanten past bij LinkedIn; benadruk dat de voorlopige cijfers geen directe personeelsvraag voorspellen."
+      },
+      "content_score_version": 2,
+      "combined_score": 59,
+      "market_interest": {
+        "theme": "productiejobs",
+        "score": 52,
+        "avg_monthly_searches": 880,
+        "keyword": "productiemedewerker",
+        "scope": "Vlaanderen, Nederlands, Google, nov 2025–okt 2026",
+        "basis": "90% Keyword Planner / 10% Search Console",
+        "market_score": 48
+      }
     }
   ],
   "first_seen_ids": {
@@ -1237,9 +1281,10 @@
     "live-concurrent-8453705fd1de3": "2026-12-23T13:44:06Z",
     "live-media-b6a1d4a4a947c271": "2026-12-23T19:42:17Z",
     "live-sector-c1850b7366868": "2026-12-23T19:42:17Z",
-    "live-sector-25b556280b5f1": "2026-12-23T19:42:17Z"
+    "live-sector-25b556280b5f1": "2026-12-23T19:42:17Z",
+    "live-sector-7050d578ee5de": "2026-12-30T14:16:12Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
