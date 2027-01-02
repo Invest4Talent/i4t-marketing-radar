@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T13:38:50Z",
+  "updated_at": "2027-01-02T19:07:10Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 3,
+  "sources_ok": 4,
   "baseline": {
     "items": [],
     "alerts": [
@@ -262,40 +262,6 @@
         "basis": "90% Keyword Planner / 10% Search Console",
         "market_score": 100
       }
-    },
-    {
-      "id": "live-sector-60e5bface6bd4",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "02/12/2026",
-      "sort": 20261202,
-      "source": "Statbel",
-      "title": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzFUMWFWUjEwM2lJUFBscGVKQmRvMnVhR09wM0lrTjduQURxcTVqNTlTR1dYVGVXTUZza3QwRV9HSldoajg4WVp1bGFWTzFnTEdfVFVFc1ptYkU2LXdPSUdNRGVxbDRnZFBvLXN0WWwxSGpGNG5jdHFUWVVnaTc5aWhISU5fMHZJVDhNenhCYnFhTnk3ZkVib2kxSXlCdW94Z1lrVnNweGFXeVE?oc=5",
-      "topic": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-02T11:58:55Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/slechts-een-op-vier-personen-met-ernstige-langdurige-hinder-heeft-een-job",
-      "ai_analysis": {
-        "samenvatting": "Volgens Statbel ervaart 7% van de 15- tot 64-jarigen ernstige langdurige hinder; 26% van hen heeft een job tegenover 67% van de totale bevolking. Van de niet-werkenden die nog zouden kunnen werken, noemt 52% aanpassing van taken en 42% aanpassing van de hoeveelheid werk als ondersteuning.",
-        "betekenis": "De cijfers tonen een grote kloof in tewerkstelling. Aanpassingen van taken en werkhoeveelheid zijn de vaakst genoemde vormen van ondersteuning bij niet-werkenden die nog kunnen werken.",
-        "marketingactie": "Maak een korte checklist voor lokale werkgevers met de twee vaakst genoemde aanpassingen: taken en hoeveelheid werk; baseer de inhoud expliciet op Statbel-cijfers uit 2025.",
-        "kanttekening": "Het gaat om schattingen op basis van subjectieve enquêteantwoorden; meerdere ondersteuningsvormen konden worden aangeduid. Vermeld dat bij publicatie."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 89,
-        "motivatie": "Sterke match voor lokale werkgevers: Statbel-cijfers bieden concrete aanknopingspunten voor een checklist over taken en werkhoeveelheid. Vermeld bij publicatie de beperkingen van d",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een praktische checklist met Statbel-cijfers is relevant voor werkgevers en HR en biedt een concrete aanleiding voor gesprek."
-      },
-      "content_score_version": 2
     },
     {
       "id": "live-sector-68d696720a168",
@@ -1294,9 +1260,10 @@
     "live-sector-25b556280b5f1": "2026-12-23T19:42:17Z",
     "live-sector-7050d578ee5de": "2026-12-30T14:16:12Z",
     "live-sector-50c5c582cd982": "2027-01-02T13:38:50Z",
-    "live-sector-25475e342070f": "2027-01-02T13:38:50Z"
+    "live-sector-25475e342070f": "2027-01-02T13:38:50Z",
+    "live-media-4db0235e2c88f8ac": "2027-01-02T19:07:10Z"
   },
-  "new_count": 2,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
